@@ -165,6 +165,8 @@ Cron, internal workers, Stripe webhooks and health routes appear in the complete
 
 ## Verification and remaining delivery work
 
+Verification completed with 312/312 tests passing, TypeScript passing, and a successful production build using `npm run build -- --webpack`. Full-repository lint reported zero errors and 48 warnings. The default Turbopack build stalled and was interrupted before using the successful webpack fallback.
+
 Backend route tests cover app onboarding, web/app Stripe returns, readiness, buyer-only pending payment access, private listing visibility, admin authorization and safe checkout return parameters. Existing business-rule tests cover claims, payout protection, pricing, refunds and notifications. These tests replace external services with stand-ins.
 
 Live HTTP testing was attempted on both all interfaces and loopback. This execution environment refused server socket binding with EPERM. An authenticated HTTP run, browser return on real devices, a real Ticketmaster transfer, verified mail delivery and a Mexican Stripe seller payout are therefore still unverified in this session. This is not a claim that every deployed endpoint has been exercised.

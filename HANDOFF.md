@@ -122,7 +122,7 @@ STRIPE_FORWARD_URL=http://localhost:3000 npm run stripe:forward
 - Send Omer the security review; update packages; fix the Google/Apple account joining.
 - Resend: no verified sending domain yet.
 - Stripe: a real Mexican Connect account, so a seller payout can be tested.
-- Mobile app cannot start seller payout setup (no endpoint).
+- Seller payout setup and state now have mobile endpoints, implemented locally. See docs/MOBILE_API_AUDIT.md. Device and real Mexican Stripe verification remain outstanding.
 - Offered, not answered: make the Stripe forwarder time out and default to port 3000.
 - Noticed, not investigated: two refund webhooks from the previous day failed with `external_refund_mismatch`.
 
@@ -132,3 +132,5 @@ STRIPE_FORWARD_URL=http://localhost:3000 npm run stripe:forward
 User requested complete mobile business-flow API coverage and a developer handoff. Added resale seller Connect status/onboarding with app callbacks, single listing details with owner visibility, buyer-only unpaid payment status, mobile checkout success/cancel returns carrying orderId, paginated market discovery and grouped event offers, admin resale listing/order queues, Bearer authorization on shared resale admin evidence/decision handlers, and Bearer account export/sign-out-everywhere. Account exports now include external resale records. Shared CORS includes DELETE.
 
 Existing business services and conditional review/payout rules are reused. New implementation is local and uncommitted. Do not deploy solely on source coverage. The sandbox refused dev-server socket binding on both 0.0.0.0 and 127.0.0.1, so real HTTP/device/Stripe acceptance is outstanding. Read docs/MOBILE_API_AUDIT.md and sheryar.md, and regenerate the full inventory, source contracts and Postman collection with node scripts/audit-api-contracts.mjs. New route tests are scripts/test-mobile-resale-api.mjs.
+
+Verification for the mobile checkpoint completed with 312/312 tests, passing TypeScript and a successful webpack production build. Full-repository lint had zero errors and 48 warnings. Default Turbopack build stalled and was interrupted. App/device and live Mexican seller payout acceptance remain unverified.
