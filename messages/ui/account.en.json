@@ -1,0 +1,127 @@
+{
+  "UiAccount": {
+    "nav": {
+      "label": "Account sections",
+      "profile": "Profile",
+      "security": "Security",
+      "notifications": "Notifications",
+      "privacy": "Data & privacy"
+    },
+    "profile": {
+      "verifyTitle": "Verify your email address",
+      "emailHint": "Your sign-in email can't be changed here.",
+      "unsaved": "Unsaved changes",
+      "verifyBody": "You need a verified email to buy or sell tickets. We'll send a link to {email}. It works for 24 hours.",
+      "verifySent": "Email sent"
+    },
+    "security": {
+      "title": "Security",
+      "description": "Your password and the devices you're signed in on.",
+      "passwordNote": "Changing it signs you out on every device, including this one.",
+      "signOutTitle": "Sign out everywhere",
+      "signOutDescription": "Ends every session on the web and in the app, including this one. You'll need to sign in again on each device.",
+      "signOutHold": "Hold to sign out everywhere",
+      "signOutHolding": "Keep holding to sign out…",
+      "signingOut": "Signing out…",
+      "signOutFailed": "We could not sign out your sessions."
+    },
+    "auth": {
+      "passwordsMatch": "Passwords match",
+      "passwordsDiffer": "Passwords don't match yet",
+      "nextTitle": "What happens next",
+      "forgotStep1": "Enter the email address you use to sign in.",
+      "forgotStep2": "If an account exists for it, we email you a reset link. The link works for 30 minutes.",
+      "forgotStep3": "Open the link and choose a new password. You'll then be signed out on your other devices.",
+      "resetTipsTitle": "Good to know",
+      "resetTip1": "Reset links work for 30 minutes. If yours has expired, request another one.",
+      "resetTip2": "After the reset, every device signed in to your account is signed out.",
+      "resetTip3": "Use a password you don't use on any other site.",
+      "verifyWhyTitle": "About email verification",
+      "verifyWhy1": "Verifying confirms that this email address belongs to you.",
+      "verifyWhy2": "Verification links work for 24 hours.",
+      "verifyWhy3": "If your link has expired, send a new one from your account settings."
+    },
+    "privacy": {
+      "title": "Data & privacy",
+      "description": "Take a copy of your data, or close your account.",
+      "includedTitle": "What's in it",
+      "included1": "A ZIP file with a README and your account details (account.json).",
+      "included2": "One JSON file for each kind of record linked to your account.",
+      "included3": "Security secrets are left out: password and sign-in token hashes, notification credentials and ticket QR secrets."
+    },
+    "deletion": {
+      "whatTitle": "What deleting removes",
+      "what1": "Your profile, sign-in details and any open sign-in, verification or reset links.",
+      "what2": "Notification subscriptions on all your devices, and your support conversations.",
+      "what3": "Purchase and sale records may be kept where required for accounting, refunds, disputes or legal obligations.",
+      "holding": "Keep holding to delete…",
+      "holdToDelete": "Hold to delete permanently"
+    },
+    "notifications": {
+      "description": "Push notifications for this browser or installed app.",
+      "switchLabel": "Push notifications on this device",
+      "perDevice": "This setting only applies to the device you're using now. Turn it on separately on each phone or computer.",
+      "status": {
+        "loading": "Checking",
+        "unsupported": "Not supported",
+        "ios_install_required": "Install required",
+        "denied": "Blocked",
+        "disabled": "Off",
+        "enabled": "On",
+        "error": "Couldn't update"
+      }
+    },
+    "support": {
+      "filterLabel": "Filter tickets",
+      "tabActive": "Active",
+      "tabClosed": "Closed",
+      "tabAll": "All",
+      "noActiveTitle": "Nothing open right now",
+      "noActiveDescription": "Need help? Write to us and follow the reply here.",
+      "noClosedTitle": "No closed tickets",
+      "noClosedDescription": "Tickets move here once they're resolved or closed.",
+      "statActive": "Active",
+      "statWaiting": "Waiting on you",
+      "statUnread": "New replies",
+      "faqEyebrow": "Help",
+      "faqTitle": "Common questions",
+      "faqStatusesQ": "What do the ticket statuses mean?",
+      "faqStatusesA1": "Waiting on support: we have your latest message and it's our turn to reply.",
+      "faqStatusesA2": "Waiting on you: the support team has replied and may need more information from you.",
+      "faqStatusesA3": "Resolved: we think it's sorted. Reply if it isn't and the ticket reopens. Closed tickets can't take new replies, so open a new ticket instead.",
+      "faqReplyQ": "Where will I see the reply?",
+      "faqReplyA": "Replies appear in the ticket conversation, and the ticket is marked \"New reply\" in your list.",
+      "faqHowQ": "How does resale on Ticket-Tock work?",
+      "faqSafeQ": "Can I pay the seller directly?",
+      "faqProblemQ": "What if my ticket doesn't arrive?",
+      "faqPayoutQ": "When do sellers get paid?",
+      "messageTooShort": "{count, plural, one {# more character needed} other {# more characters needed}}",
+      "messageCount": "{count, number} / {max, number}",
+      "tipsTitle": "Tips for a faster answer",
+      "tip1": "Pick the topic that fits best.",
+      "tip2": "Include the order number, event name and date if it's about a purchase or sale.",
+      "tip3": "Describe what you expected and what happened instead.",
+      "tipNever": "Never share your password or full card details in a ticket.",
+      "messageTotal": "{count, plural, one {# message} other {# messages}}",
+      "showEarlier": "{count, plural, one {Show # earlier message} other {Show # earlier messages}}",
+      "hideEarlier": "Hide earlier messages",
+      "statusHint": {
+        "open": "Your ticket is in the queue. A support team member will reply here.",
+        "in_progress": "The support team is working on this.",
+        "waiting_on_customer": "The support team replied and is waiting for you. Reply below to keep it moving.",
+        "waiting_on_support": "We have your latest message. The next reply will appear here.",
+        "resolved": "Marked as resolved. If it isn't, reply below and the ticket reopens.",
+        "closed": "This ticket is closed. Open a new ticket if you still need help."
+      },
+      "closedCount": "Closed ({count})",
+      "messageHint": "About a purchase or sale? Include the order number, event name and date."
+    },
+    "tockmission": {
+      "towardMinimum": "Toward the minimum withdrawal",
+      "pendingQ": "When do pending earnings become available?"
+    },
+    "team": {
+      "eyebrow": "Team invite"
+    }
+  }
+}

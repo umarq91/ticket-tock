@@ -1,0 +1,10 @@
+{
+  "UiAdmin": {
+    "queue": {
+      "nothingWaiting": "Nada pendente",
+      "review": "Revisar",
+      "newTab": "(abre em outra aba)",
+      "finished": "Solicitações concluídas"
+    }
+  }
+}

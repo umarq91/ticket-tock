@@ -1,0 +1,233 @@
+{
+  "NoticesPlatform": {
+    "accountPasswordChanged": {
+      "title": "Sua senha foi alterada",
+      "body": "Se não foi você, redefina sua senha agora e fale com o suporte."
+    },
+    "accountSignedOutEverywhere": {
+      "title": "Você saiu de todos os dispositivos",
+      "body": "Se não foi você, altere sua senha agora."
+    },
+    "orderPaid": {
+      "title": "{quantity, plural, one {Seu ingresso para {event} está pronto} other {Seus # ingressos para {event} estão prontos}}",
+      "body": "Abra sua compra para ver o QR code da entrada."
+    },
+    "refundRejected": {
+      "title": "Seu reembolso de {event} não foi aprovado",
+      "body": "{hasNote, select, yes {Motivo: “{note}”.} other {Fale com o suporte se tiver dúvidas.}} Seu ingresso continua válido."
+    },
+    "refundSucceeded": {
+      "title": "Você foi reembolsado por {event}",
+      "body": "{amount} voltaram para a mesma forma de pagamento. Seu banco pode levar alguns dias para mostrar o valor."
+    },
+    "refundDelayed": {
+      "title": "Seu reembolso de {event} está atrasado",
+      "body": "O reembolso de {amount} não foi concluído. Nossa equipe está verificando."
+    },
+    "eventCancelled": {
+      "title": "{event} foi cancelado",
+      "body": "Você será reembolsado pela mesma forma de pagamento.{hasNote, select, yes { Motivo: “{note}”.} other {}}"
+    },
+    "eventRescheduled": {
+      "title": "{event} tem uma nova data",
+      "body": "Agora começa em {startsAt}. Seu ingresso continua válido."
+    },
+    "resaleBought": {
+      "title": "Seu ingresso para {event} está pronto",
+      "body": "Você o comprou na revenda. Abra seus ingressos para ver o QR code da entrada."
+    },
+    "resaleRefunded": {
+      "title": "Seu reembolso de {event} está a caminho",
+      "body": "O evento foi cancelado. Estamos devolvendo {amount} ao cartão usado no pagamento."
+    },
+    "resaleSold": {
+      "title": "Você vendeu seu ingresso para {event}",
+      "body": "O comprador já está com ele. Você receberá {amount} depois do evento."
+    },
+    "resaleSaleCancelled": {
+      "title": "Sua venda de {event} foi cancelada",
+      "body": "O evento foi cancelado e o comprador está sendo reembolsado, então esta venda não será paga."
+    },
+    "resalePaidOut": {
+      "title": "Você recebeu por {event}",
+      "body": "{amount} estão a caminho do cartão com que você comprou o ingresso."
+    },
+    "promoterApproved": {
+      "title": "Sua conta de promotor foi aprovada",
+      "body": "Você já pode publicar eventos e vender ingressos."
+    },
+    "promoterRejected": {
+      "title": "Sua conta de promotor não foi aprovada",
+      "body": "Por enquanto você não pode publicar eventos. Fale com o suporte se achar que é um engano."
+    },
+    "eventPublished": {
+      "title": "{event} foi publicado",
+      "body": "Passou na análise e os ingressos já podem ser comprados."
+    },
+    "eventRejected": {
+      "title": "{event} precisa de alterações",
+      "body": "{hasNote, select, yes {Observação do revisor: “{note}”.} other {Abra o evento para ver o que mudar.}} Depois, envie de novo.",
+      "cta": "Editar evento"
+    },
+    "eventCancellationDeclined": {
+      "title": "{event} não foi cancelado",
+      "body": "Recusamos o pedido de cancelamento, então o evento continua como estava."
+    },
+    "eventCancelledPromoter": {
+      "title": "{event} foi cancelado",
+      "body": "As vendas foram encerradas e todos os compradores estão sendo reembolsados.{hasNote, select, yes { Motivo: “{note}”.} other {}}"
+    },
+    "eventRescheduledPromoter": {
+      "title": "A data de {event} mudou",
+      "body": "Agora começa em {startsAt}. Avisamos todos que têm ingresso, e seu repasse acompanha o evento."
+    },
+    "ticketsSold": {
+      "title": "{quantity, plural, one {Você vendeu um ingresso para {event}} other {Você vendeu # ingressos para {event}}}",
+      "body": "Venda de ingressos: {amount}, antes das taxas."
+    },
+    "promoterRefundOwed": {
+      "title": "Um reembolso de {event} deixou um saldo devedor de {amount}",
+      "body": "Você já tinha recebido por essa venda. O valor sai do seu próximo repasse, ou você pode pagar agora."
+    },
+    "promoterDisputeOpened": {
+      "title": "O banco de um comprador contestou um pagamento de {event}",
+      "body": "{amount} estão em contestação. Estamos cuidando disso com o banco. Se for perdida, o valor sai do seu saldo."
+    },
+    "promoterDisputeWon": {
+      "title": "A contestação de {event} foi encerrada a seu favor",
+      "body": "Você fica com os {amount} dessa venda."
+    },
+    "promoterDisputeLost": {
+      "title": "A contestação de {event} foi perdida",
+      "body": "O banco devolveu {amount} ao comprador, e o valor saiu do seu saldo."
+    },
+    "earlyPayoutRejected": {
+      "title": "Seu repasse antecipado não foi aprovado",
+      "body": "Os {amount} que você pediu serão pagos na data normal."
+    },
+    "earlyPayoutCancelled": {
+      "title": "Seu pedido de repasse antecipado foi cancelado",
+      "body": "Seu saldo mudou depois que você pediu {amount}. Você pode enviar um novo pedido."
+    },
+    "settlementPaid": {
+      "title": "Seu repasse foi enviado",
+      "body": "{amount} estão a caminho da sua conta bancária."
+    },
+    "settlementAccountProblem": {
+      "title": "Confira sua conta de repasse para receber",
+      "body": "Não conseguimos enviar {amount}. Revise seus dados de repasse e tentaremos de novo.",
+      "cta": "Revisar dados de repasse"
+    },
+    "balanceCredited": {
+      "title": "{amount} foram adicionados ao seu saldo",
+      "body": "Nossa equipe fez este ajuste. Fale com o suporte se tiver dúvidas."
+    },
+    "balanceDebited": {
+      "title": "{amount} foram descontados do seu saldo",
+      "body": "Nossa equipe fez este ajuste. Fale com o suporte se tiver dúvidas."
+    },
+    "repaymentPaid": {
+      "title": "Recebemos seu pagamento de {amount}",
+      "body": "O valor foi adicionado ao seu saldo."
+    },
+    "repaymentFailed": {
+      "title": "Seu pagamento de {amount} não foi concluído",
+      "body": "Nada foi adicionado ao seu saldo. Você pode tentar de novo."
+    },
+    "teamInvited": {
+      "title": "{team} convidou você para a equipe",
+      "body": "Aceite até {deadlineAt} para ajudar com os eventos.",
+      "cta": "Ver convite"
+    },
+    "teamJoined": {
+      "title": "{member} entrou em {team}",
+      "body": "O convite foi aceito e já é possível começar."
+    },
+    "teamRemoved": {
+      "title": "Você não faz mais parte da equipe de {team}",
+      "body": "Você não pode mais abrir os eventos dela."
+    },
+    "tockCreditEarned": {
+      "title": "Você ganhou {amount} em TockCredit",
+      "body": "O preço do seu ingresso para {event} caiu. Você pode usar o crédito depois do evento."
+    },
+    "tockCreditExpiring": {
+      "title": "Seu TockCredit vence em breve",
+      "body": "Use seus {amount} até {expiresAt}."
+    },
+    "referralJoined": {
+      "title": "Alguém se cadastrou com o seu código",
+      "body": "Você vai ganhar quando essa pessoa comprar ingressos."
+    },
+    "referralAvailable": {
+      "title": "{amount} do TockMission estão disponíveis",
+      "body": "Esses ganhos estão confirmados e contam para o seu próximo saque."
+    },
+    "referralHeld": {
+      "title": "{amount} do TockMission estão retidos",
+      "body": "Nossa equipe está analisando esses ganhos. Por enquanto você não pode sacá-los."
+    },
+    "referralReversed": {
+      "title": "{amount} foram descontados dos seus ganhos do TockMission",
+      "body": "A compra de origem foi reembolsada, contestada ou analisada pela nossa equipe."
+    },
+    "referralPaid": {
+      "title": "Seu saque do TockMission foi enviado",
+      "body": "{amount} estão a caminho da sua conta bancária."
+    },
+    "referralPayoutFailed": {
+      "title": "Seu saque do TockMission não foi concluído",
+      "body": "Os {amount} voltaram para o seu saldo. Você pode tentar de novo."
+    },
+    "adminEventReview": {
+      "title": "Analise {event}",
+      "body": "Um promotor enviou para aprovação. Começa em {startsAt}.",
+      "cta": "Analisar evento"
+    },
+    "adminEventCancellation": {
+      "title": "Decida se {event} será cancelado",
+      "body": "As vendas ficam pausadas até você decidir. Ao aprovar, todos os compradores são reembolsados.{hasNote, select, yes { Motivo: “{note}”.} other {}}",
+      "cta": "Analisar pedido"
+    },
+    "adminPromoterReview": {
+      "title": "Analise o promotor {promoter}",
+      "body": "Os eventos só podem ser publicados depois que você aprovar a conta.",
+      "cta": "Analisar promotor"
+    },
+    "adminTicketRefundReview": {
+      "title": "Analise um reembolso de {event}",
+      "body": "Um comprador pediu {amount} de volta.",
+      "cta": "Analisar reembolso"
+    },
+    "adminTicketRefundFailed": {
+      "title": "O reembolso de um ingresso de {event} falhou",
+      "body": "O Stripe não conseguiu devolver {amount} ao comprador. Abra os reembolsos para ver o motivo e tentar de novo.",
+      "cta": "Ver reembolsos"
+    },
+    "adminTicketDispute": {
+      "title": "Responda a uma contestação de {event}",
+      "body": "O banco do comprador contesta {amount}. {hasDeadlineAt, select, yes {Envie as provas no Stripe até {deadlineAt}.} other {Envie as provas no Stripe.}}",
+      "cta": "Ver evento"
+    },
+    "adminEarlyPayoutReview": {
+      "title": "{promoter} pediu um repasse antecipado",
+      "body": "Aprove ou recuse a transferência de {amount}.",
+      "cta": "Analisar repasse"
+    },
+    "adminEarlyPayoutStuck": {
+      "title": "Tente de novo o repasse antecipado de {promoter}",
+      "body": "Foi aprovado, mas a transferência de {amount} não pôde ser preparada.",
+      "cta": "Tentar de novo"
+    },
+    "adminSettlementFailed": {
+      "title": "O repasse para {promoter} falhou",
+      "body": "{amount} não foram enviados ({number}). Uma nova tentativa é feita a cada hora; confira a conta no Stripe.",
+      "cta": "Ver promotores"
+    },
+    "adminResalePayoutFailed": {
+      "title": "O pagamento de uma revenda de {event} falhou",
+      "body": "O vendedor não recebeu {amount} e não haverá nova tentativa. Envie pelo Stripe.",
+      "cta": "Ver evento"
+    }
+  }
+}

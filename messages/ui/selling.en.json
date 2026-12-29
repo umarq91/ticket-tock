@@ -1,0 +1,133 @@
+{
+  "UiSelling": {
+    "steps": {
+      "label": "Listing steps",
+      "complete": "complete",
+      "incomplete": "not complete yet",
+      "ticket": "Ticket and price",
+      "detailsHint": "Copy it exactly from your Ticketmaster ticket."
+    },
+    "form": {
+      "dateHint": "The start time on your ticket, at least one hour from now.",
+      "paidHint": "Your selling price can't be higher than this.",
+      "minPrice": "Lowest price: {min}.",
+      "youAsk": "Your price",
+      "buyerPays": "Buyers pay {total}: your price plus an 11% buyer fee, which doesn't come out of your payout.",
+      "checksTitle": "Before you submit, confirm that:",
+      "preparing": "Preparing images…",
+      "submitted": "Submitted",
+      "notSubmitted": "Not submitted",
+      "coverRule": "Before uploading, cover QR codes and barcodes (anyone who has them could use the ticket), card numbers and personal details that aren't needed.",
+      "keepRule": "Keep the event name, date, section or seat and price readable.",
+      "privateRule": "Only the review team sees these images."
+    },
+    "listings": {
+      "all": "All",
+      "showMore": "Show {count} more listings",
+      "pendingHint": "Our team is checking your evidence. Buyers can't see it yet.",
+      "keepHolding": "Keep holding to withdraw…",
+      "holdToWithdraw": "Hold to withdraw listing",
+      "seeSale": "See the sale"
+    },
+    "gate": {
+      "signinTitle": "Got a ticket you can't use?",
+      "signinBody": "Sign in to list it at your price, up to what you paid.",
+      "verifyTitle": "Verify your email first"
+    },
+    "payout": {
+      "notStarted": "Not started",
+      "inProgress": "In progress",
+      "step": "Step 1 of 2",
+      "startTitle": "Set up your payouts first",
+      "continueTitle": "Finish setting up your payouts",
+      "body": "Add your ID and bank details on Stripe so you can be paid for your ticket. We never see them.",
+      "startAction": "Set up with Stripe",
+      "continueAction": "Continue with Stripe",
+      "opening": "Opening Stripe…",
+      "secure": "Opens Stripe's secure page",
+      "nextTitle": "Step 2: List your ticket",
+      "nextHint": "Unlocks when your payouts are ready."
+    },
+    "how": {
+      "title": "How selling works",
+      "reviewTitle": "We review it",
+      "reviewBody": "Our team checks your evidence before anything is published. Until then it shows as Pending review.",
+      "saleTitle": "It goes on sale",
+      "saleBody": "Once approved, it's on the Market at your price. Sales close 1 hour before the event starts.",
+      "transferTitle": "You transfer it",
+      "transferBody": "When it sells, send it to the buyer's email in Ticketmaster within 24 hours of payment, and no later than 30 minutes before the start.",
+      "payoutTitle": "You get paid",
+      "payoutBody": "Stripe pays you 72 hours after the event ends, as long as no problem is reported."
+    },
+    "faq": {
+      "title": "Questions sellers ask",
+      "priceQ": "Can I sell for more than I paid?",
+      "priceA": "No. Your selling price can't be higher than the price you originally paid. There is also a minimum price, shown under the price field.",
+      "withdrawQ": "Can I take my listing down?",
+      "withdrawA": "Yes. While a listing is pending review or on sale, you can withdraw it from My listings. Once a buyer has paid, it can no longer be withdrawn.",
+      "lateQ": "What if I don't send the transfer in time?",
+      "lateA": "If the transfer isn't sent by the deadline, the buyer is refunded and you won't be paid for that sale.",
+      "excludedQ": "Which tickets can't be sold?",
+      "excludedA": "Football tickets and named tickets that can't be transferred. The ticket must allow an official Ticketmaster transfer.",
+      "feesQ": "What fees do I pay?",
+      "feesA": "A 5% seller fee comes out of your price, and nothing else is deducted. Buyers pay an 11% buyer fee on top at checkout, which doesn't change your payout."
+    },
+    "orders": {
+      "youPaid": "You paid",
+      "youReceive": "You receive",
+      "details": "Order details",
+      "timeline": "Order progress",
+      "ticketPrice": "Ticket price",
+      "buyerFee": "Buyer fee",
+      "sellerFee": "Seller fee",
+      "reference": "Order",
+      "results": "{count, plural, one {# order matches} other {# orders match}}",
+      "emptyTitle": "Nothing here yet",
+      "emptyHint": "Tickets you buy or sell show up here, with the next step for each one.",
+      "browse": "Browse tickets",
+      "sell": "Sell a ticket",
+      "intro": "Your money is held until after the event. If something goes wrong, open the order and report it.",
+      "todo": "Your turn",
+      "sendBy": "Send it by {deadline}, venue time",
+      "sendLate": "If it isn't sent by then, the buyer is refunded and you won't be paid.",
+      "sendTo": "In {platform}, transfer the ticket to this email:",
+      "replyBy": "Reply by {deadline}, venue time",
+      "replyLate": "If you don't, the buyer is refunded automatically.",
+      "waitingSeller": "The seller must send it by {deadline}, venue time.",
+      "waitingHint": "It goes to your Ticket-Tock email in {platform}. When it arrives, accept it there, then confirm here.",
+      "openClaims": "{count, plural, one {# open claim} other {# open claims}}"
+    },
+    "timeline": {
+      "paid": "Paid",
+      "transferSent": "Transfer sent",
+      "received": "You received the ticket",
+      "buyerReceived": "Buyer received the ticket",
+      "qrReady": "QR code ready",
+      "claim": "Problem reported",
+      "refunded": "Refunded",
+      "payout": "Seller payout",
+      "complete": "Protection period ends",
+      "done": "done",
+      "current": "in progress",
+      "upcoming": "upcoming",
+      "expected": "Expected",
+      "dueBy": "Due by"
+    },
+    "actions": {
+      "sending": "Sending…",
+      "holdHint": "Press and hold to confirm.",
+      "addProofFirst": "Add a screenshot of the transfer first.",
+      "markSentHint": "Press and hold, only after you've completed the transfer.",
+      "cancelReport": "Cancel report",
+      "reportHint": "Your money stays held while we look into it. Press and hold the button to send the report."
+    },
+    "resaleResult": {
+      "help": "Contact support",
+      "doorTip": "Show the new QR code at the door. The seller's old code no longer works."
+    },
+    "resaleControls": {
+      "holdToCancel": "Hold to cancel listing",
+      "optional": "Optional"
+    }
+  }
+}

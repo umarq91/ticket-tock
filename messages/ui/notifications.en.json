@@ -1,0 +1,57 @@
+{
+  "NotificationsUi": {
+    "title": "Notifications",
+    "metadataDescription": "What you need to do and what's new with your tickets, sales and account.",
+    "eyebrow": "Your activity",
+    "description": "Things to do stay here until they're done. Opening or reading them doesn't remove them.",
+    "tabsLabel": "Which notifications to show",
+    "tabs": {
+      "all": "All",
+      "todo": "To do",
+      "unread": "Unread"
+    },
+    "toDo": "To do",
+    "recent": "Recent",
+    "done": "Done",
+    "now": "Now",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "unreadPrefix": "Unread:",
+    "todoCount": "{count, plural, one {# thing to do} other {# things to do}}",
+    "unreadCount": "{count, plural, one {# unread} other {# unread}}",
+    "newCount": "{count, plural, one {# new notification} other {# new notifications}}",
+    "moreTodo": "{count, plural, one {+# more to do} other {+# more to do}}",
+    "due": {
+      "overdue": "Overdue",
+      "minutes": "{count, plural, one {Due in # min} other {Due in # min}}",
+      "hours": "{count, plural, one {Due in # h} other {Due in # h}}",
+      "days": "{count, plural, one {Due in # day} other {Due in # days}}"
+    },
+    "markAllRead": "Mark all read",
+    "allRead": "Everything is marked as read.",
+    "seeAll": "See all notifications",
+    "view": "View",
+    "dismiss": "Dismiss",
+    "loading": "Loading notifications",
+    "loadError": "We couldn't load your notifications.",
+    "tryAgain": "Try again",
+    "loadMore": "Load more",
+    "loadingMore": "Loading…",
+    "loadMoreError": "We couldn't load more. Try again.",
+    "empty": {
+      "all": {
+        "title": "No notifications yet",
+        "body": "Updates about your purchases, sales and account will appear here."
+      },
+      "todo": {
+        "title": "Nothing to do",
+        "body": "If a purchase, sale or review needs something from you, it will appear here."
+      },
+      "unread": {
+        "title": "You've read everything",
+        "body": "New notifications will appear here."
+      }
+    },
+    "push": "Want to hear from us when the site is closed? <link>Manage push notifications on this device</link>"
+  }
+}

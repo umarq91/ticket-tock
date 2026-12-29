@@ -1,0 +1,129 @@
+{
+  "UiDiscovery": {
+    "trust": {
+      "label": "Por qué comprar aquí",
+      "reviewed": "Nuestro equipo revisa cada publicación",
+      "transfer": "Transferencia oficial de Ticketmaster",
+      "held": "Al vendedor se le paga hasta después del evento"
+    },
+    "filters": {
+      "sortLabel": "Ordenar boletos",
+      "budgetLabel": "Precio total máximo",
+      "anyPrice": "Cualquier precio",
+      "upTo": "Hasta {price}",
+      "active": "Filtros activos",
+      "remove": "Quitar filtro: {label}",
+      "clearAll": "Quitar todos",
+      "query": "“{q}”",
+      "showing": "Mostrando {from}–{to} de {total}",
+      "budgetNote": "El filtro de presupuesto solo incluye boletos con precio en MXN.",
+      "open": "Filtros"
+    },
+    "board": {
+      "viewLabel": "Qué boletos mostrar",
+      "all": "Todos en esta página",
+      "saved": "Guardados",
+      "savedHint": "Los boletos guardados solo se recuerdan en este dispositivo.",
+      "today": "Hoy",
+      "tomorrow": "Mañana",
+      "transfer": "Transferencia de Ticketmaster",
+      "total": "Total"
+    },
+    "steps": {
+      "title": "Cómo funciona TockTrade",
+      "buy": {
+        "title": "Compra con nuestro checkout",
+        "body": "Elige un boleto y paga en el checkout seguro de Ticket-Tock. El precio que ves ya incluye el cargo por servicio."
+      },
+      "transfer": {
+        "title": "Recíbelo en Ticketmaster",
+        "body": "El vendedor te transfiere el boleto a tu cuenta de Ticketmaster dentro de las 24 horas posteriores a tu pago, y siempre antes de que empiece el evento."
+      },
+      "protect": {
+        "title": "Protegido hasta después del show",
+        "body": "Retenemos el dinero del vendedor hasta después del evento. Si el boleto no te llega o no funciona, repórtalo y lo revisamos antes de pagarle a nadie."
+      }
+    },
+    "empty": {
+      "reset": "Restablecer filtros"
+    },
+    "faq": {
+      "title": "Dudas antes de comprar",
+      "price": {
+        "q": "¿Qué incluye el precio?",
+        "a": "El precio de cada boleto es el total que pagas, con el cargo por servicio de Ticket-Tock incluido. En la página del evento puedes ver por separado el precio del boleto y el cargo por servicio antes de ir al checkout."
+      },
+      "delivery": {
+        "q": "¿Cómo recibo mi boleto?",
+        "a": "Después de que pagas, el vendedor te transfiere el boleto a tu cuenta de Ticketmaster. Tiene 24 horas a partir de tu pago y, como máximo, hasta 30 minutos antes de que empiece el evento. Si no lo envía a tiempo, te reembolsamos automáticamente."
+      },
+      "hold": {
+        "q": "¿Me apartan el boleto mientras pago?",
+        "a": "Sí. Cuando inicias el checkout, el boleto queda apartado para ti durante 30 minutos para que nadie más lo compre mientras pagas."
+      },
+      "date": {
+        "q": "¿Por qué me piden confirmar la fecha?",
+        "a": "Antes del checkout te mostramos la fecha y la hora del evento y te pedimos confirmar que coinciden con el boleto que quieres. Sin esa confirmación no abrimos el checkout; así evitamos que compres un boleto para otra función."
+      },
+      "cutoff": {
+        "q": "¿Hasta cuándo puedo comprar?",
+        "a": "Los boletos que se entregan por transferencia de Ticketmaster dejan de venderse 1 hora antes de que empiece el evento, para que el vendedor alcance a enviarlos."
+      },
+      "problem": {
+        "q": "¿Y si algo sale mal?",
+        "a": "Repórtalo desde Mis compras y ventas. Puedes reportar una transferencia que no llegó antes del evento, y problemas en la entrada, como que no te dejen pasar, hasta 24 horas después de que empiece. Un reporte detiene el pago al vendedor hasta que se resuelva, y el vendedor tiene 48 horas para responder."
+      },
+      "direct": {
+        "q": "¿Puedo pagarle directo al vendedor?",
+        "a": "No. Paga solo con el checkout de Ticket-Tock: eso es lo que mantiene tu dinero protegido. Nunca le mandes dinero a un vendedor ni compres capturas de pantalla o códigos QR reenviados. Nuestra revisión manual reduce el riesgo, pero no es una verificación del emisor del boleto."
+      },
+      "sell": {
+        "q": "¿Cómo funciona vender?",
+        "a": "Publica un boleto elegible de Ticketmaster con tu evidencia. Nuestro equipo lo revisa antes de publicarlo. Cuando se vende, lo transfieres en Ticketmaster y te pagamos después del evento, cuando termina el periodo de protección y se resuelve cualquier reporte."
+      }
+    },
+    "offer": {
+      "lowest": "Precio más bajo",
+      "yours": "Tu publicación",
+      "selected": "Seleccionado",
+      "compare": "Los precios incluyen el cargo por servicio. Elige uno para ver el desglose.",
+      "summary": "Tu boleto",
+      "ticketPrice": "Precio del boleto",
+      "serviceCharge": "Cargo por servicio",
+      "total": "Total",
+      "totalNote": "Es el monto total que se cobra en el checkout.",
+      "salesClose": "La venta cierra",
+      "sendBy": "El vendedor lo envía",
+      "sendByValue": "24 h después del pago, a más tardar {time}",
+      "afterTitle": "Qué pasa después de pagar",
+      "pay": {
+        "title": "Tu boleto queda apartado mientras pagas",
+        "body": "El checkout te aparta el boleto durante 30 minutos. Primero confirmas la fecha del evento y luego pagas de forma segura."
+      },
+      "send": {
+        "title": "El vendedor lo envía en Ticketmaster",
+        "body": "Tiene 24 horas a partir de tu pago y, como máximo, hasta {time}. Si no lo envía a tiempo, te reembolsamos automáticamente."
+      },
+      "accept": {
+        "title": "Lo aceptas en Ticketmaster",
+        "body": "Acepta la transferencia en tu cuenta de Ticketmaster. Confirmar que lo recibiste en Ticket-Tock es opcional."
+      },
+      "protect": {
+        "title": "Tu dinero sigue protegido",
+        "body": "Al vendedor se le paga hasta después del evento. Si el boleto no llega o no funciona, repórtalo desde Mis compras y ventas.",
+        "short": "Al vendedor se le paga hasta después del evento."
+      },
+      "qr": {
+        "title": "Recibes el código QR en Ticket-Tock",
+        "body": "El código QR del boleto te llega en Ticket-Tock justo después de pagar."
+      },
+      "redirecting": "Te llevamos al checkout…",
+      "all": "Todos los boletos del evento",
+      "refund": "Si no lo envía a tiempo, te reembolsamos automáticamente."
+    },
+    "loading": {
+      "label": "Cargando boletos"
+    },
+    "browse": "Ver boletos"
+  }
+}

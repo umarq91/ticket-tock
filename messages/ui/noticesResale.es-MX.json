@@ -1,0 +1,174 @@
+{
+  "NoticesResale": {
+    "buyerPaid": {
+      "title": "Compraste una entrada para {event}",
+      "body": "{hasDeadlineAt, select, yes {El vendedor tiene hasta el {deadlineAt} para transferírtela. Te avisaremos cuando vaya en camino.} other {El vendedor te la transferirá. Te avisaremos cuando vaya en camino.}}"
+    },
+    "buyerQrReady": {
+      "title": "Tu entrada para {event} está lista",
+      "body": "Abre tu compra para ver el código QR de acceso.",
+      "cta": "Ver entrada"
+    },
+    "buyerTransferSent": {
+      "title": "Te enviaron tu entrada para {event}",
+      "body": "Acéptala en tu app de entradas y confirma aquí que la tienes o reporta un problema.",
+      "cta": "Revisar entrada"
+    },
+    "buyerTransferApproved": {
+      "title": "Revisa tu entrada para {event}",
+      "body": "Revisamos el comprobante del vendedor. Confirma que tienes la entrada o reporta un problema antes del {deadlineAt}.",
+      "cta": "Confirmar o reportar"
+    },
+    "buyerConfirmReminder": {
+      "title": "¿Ya tienes tu entrada para {event}?",
+      "body": "Confirma que la recibiste o reporta un problema antes del {deadlineAt}. Después, se podrá pagar al vendedor.",
+      "cta": "Confirmar o reportar"
+    },
+    "buyerOnHold": {
+      "title": "Estamos revisando tu compra para {event}",
+      "body": "El pago al vendedor está retenido mientras nuestro equipo revisa la transferencia. Aún puedes avisarnos si algo está mal."
+    },
+    "buyerClaimInReview": {
+      "title": "Estamos revisando tu reporte sobre {event}",
+      "body": "Nuestro equipo ya tiene lo necesario para decidir. El pago al vendedor sigue retenido hasta entonces."
+    },
+    "buyerClaimDeclined": {
+      "title": "No aceptamos tu reporte sobre {event}",
+      "body": "Decidimos a favor del vendedor. Abre tu compra para ver el motivo."
+    },
+    "buyerRefundStarted": {
+      "title": "Tu reembolso de {event} va en camino",
+      "body": "Estamos devolviendo {amount} a la tarjeta con la que pagaste."
+    },
+    "buyerRefunded": {
+      "title": "Te reembolsamos {event}",
+      "body": "Devolvimos {amount} a la tarjeta con la que pagaste. Tu banco puede tardar unos días en reflejarlo."
+    },
+    "sellerListingApproved": {
+      "title": "Tu entrada para {event} está a la venta",
+      "body": "Pasó la revisión y los compradores ya pueden verla."
+    },
+    "sellerListingRejected": {
+      "title": "No aprobamos tu entrada para {event}",
+      "body": "{hasNote, select, yes {Nota del revisor: “{note}”.} other {Abre tus publicaciones para ver el motivo.}} Puedes publicarla de nuevo cuando lo corrijas."
+    },
+    "sellerListingRemoved": {
+      "title": "Retiramos tu publicación de {event}",
+      "body": "{hasNote, select, yes {Motivo: “{note}”.} other {Abre tus publicaciones para ver el motivo.}}"
+    },
+    "sellerSold": {
+      "title": "Vendiste tu entrada para {event}",
+      "body": "Transfiérela al comprador y sube el comprobante antes del {deadlineAt}. Recibirás {amount}.",
+      "cta": "Transferir entrada"
+    },
+    "sellerSoldQr": {
+      "title": "Vendiste tu entrada para {event}",
+      "body": "El comprador ya tiene el código QR. Recibirás {amount} después del evento."
+    },
+    "sellerTransferReminder": {
+      "title": "Transfiere ya tu entrada para {event}",
+      "body": "Si no subes el comprobante antes del {deadlineAt}, se le reembolsará al comprador y no recibirás el pago.",
+      "cta": "Transferir entrada"
+    },
+    "sellerProofRejected": {
+      "title": "Sube un nuevo comprobante para {event}",
+      "body": "No pudimos aceptar el anterior.{hasNote, select, yes { Nota del revisor: “{note}”.} other {}}",
+      "cta": "Subir comprobante"
+    },
+    "sellerProofSentOnly": {
+      "title": "Completa la transferencia de {event}",
+      "body": "Tu comprobante muestra una invitación, no una transferencia completada. Súbelo de nuevo cuando el comprador la acepte.{hasNote, select, yes { Nota del revisor: “{note}”.} other {}}",
+      "cta": "Subir comprobante"
+    },
+    "sellerProofApproved": {
+      "title": "Aprobamos tu transferencia de {event}",
+      "body": "Si el comprador no reporta ningún problema, tu pago se libera después del {payoutAt}."
+    },
+    "sellerBuyerConfirmed": {
+      "title": "El comprador ya tiene tu entrada para {event}",
+      "body": "Confirmó que la recibió. Tu pago se libera después del {payoutAt}."
+    },
+    "sellerClaimReply": {
+      "title": "El comprador reportó un problema con {event}",
+      "body": "Responde antes del {deadlineAt}. Si no respondes, se le reembolsará al comprador.",
+      "cta": "Responder"
+    },
+    "sellerOnHold": {
+      "title": "Tu pago de {event} está retenido",
+      "body": "Nuestro equipo está revisando la transferencia. Por ahora no tienes que hacer nada."
+    },
+    "sellerClaimWon": {
+      "title": "Decidimos a tu favor sobre {event}",
+      "body": "No aceptamos el reporte del comprador, así que tu venta sigue en pie."
+    },
+    "sellerClaimLost": {
+      "title": "Decidimos a favor del comprador sobre {event}",
+      "body": "Se le está reembolsando al comprador y no recibirás el pago de esta venta. Abre la operación para ver el motivo."
+    },
+    "sellerSaleCancelled": {
+      "title": "Se canceló tu venta de {event}",
+      "body": "Se le está reembolsando al comprador, así que no recibirás el pago de esta venta."
+    },
+    "sellerDispute": {
+      "title": "Tu pago de {event} está retenido",
+      "body": "El banco del comprador abrió una disputa. Nosotros la atendemos y liberaremos o cancelaremos tu pago cuando se resuelva."
+    },
+    "sellerPaidOut": {
+      "title": "Te pagamos {event}",
+      "body": "{amount} va en camino a tu cuenta bancaria."
+    },
+    "sellerPayoutBlocked": {
+      "title": "Termina de configurar tus pagos para cobrar",
+      "body": "Tienes {amount} pendientes de {event}. Stripe necesita antes más datos tuyos.",
+      "cta": "Terminar configuración"
+    },
+    "adminListingReview": {
+      "title": "Revisa una publicación de {event}",
+      "body": "Comprueba la entrada y el comprobante de compra. El evento empieza el {startsAt}.",
+      "cta": "Revisar publicación"
+    },
+    "adminProofReview": {
+      "title": "Revisa el comprobante de transferencia de {event}",
+      "body": "El vendedor ya lo subió y el comprador espera tu decisión.",
+      "cta": "Revisar comprobante"
+    },
+    "adminClaimReview": {
+      "title": "Decide un reclamo sobre {event}",
+      "body": "El dinero está retenido hasta que decidas a favor del comprador o del vendedor.",
+      "cta": "Revisar reclamo"
+    },
+    "adminRefundFailed": {
+      "title": "Falló un reembolso de {event}",
+      "body": "Stripe no pudo devolver {amount} al comprador. Resuélvelo en Stripe.",
+      "cta": "Ver operación"
+    },
+    "adminDispute": {
+      "title": "Responde una disputa de tarjeta de {event}",
+      "body": "El banco del comprador disputa {amount}. Envía la evidencia en Stripe antes de su fecha límite.",
+      "cta": "Ver operación"
+    },
+    "adminPayoutFailed": {
+      "title": "Falló el pago a un vendedor de {event}",
+      "body": "Stripe rechazó {amount} ({reason}). Se reintenta cada hora.",
+      "cta": "Ver operación"
+    },
+    "adminNoticeFailed": {
+      "title": "Un comprador no recibió su correo sobre {event}",
+      "body": "El pago al vendedor está en espera porque el correo de aprobación no se entregó. Contacta al comprador.",
+      "cta": "Ver operación"
+    },
+    "staffTicketWaiting": {
+      "title": "El ticket {number} espera respuesta",
+      "body": "{subject}",
+      "cta": "Responder"
+    },
+    "supportReplied": {
+      "title": "Soporte respondió a {number}",
+      "body": "{subject}"
+    },
+    "supportResolved": {
+      "title": "El ticket {number} está resuelto",
+      "body": "{subject}"
+    }
+  }
+}

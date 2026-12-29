@@ -1,0 +1,236 @@
+{
+  "UiDashboard": {
+    "common": {
+      "holdHint": "Mantenha pressionado para confirmar. Se soltar antes, cancela.",
+      "saving": "Salvando…"
+    },
+    "claimDecision": {
+      "noteLabel": "Nota para o registro (opcional)",
+      "saving": "Salvando a decisão…",
+      "holdHint": "Mantenha um botão pressionado para decidir. Reembolsos e repasses começam na hora.",
+      "paySeller": "Pagar vendedor",
+      "refundBuyer": "Reembolsar comprador",
+      "error": "Não foi salvo. Atualize e tente novamente."
+    },
+    "transferReview": {
+      "noteLabel": "Nota da revisão (obrigatória)",
+      "noteHint": "Escreva pelo menos 5 caracteres para liberar as decisões.",
+      "noteReady": "Pronto. Para aprovar, marque também a caixa acima.",
+      "checked": "Conferi que a transferência da Ticketmaster foi aceita ou concluída (não apenas enviada ou pendente) e que o e-mail do comprador, o evento, a data, o assento e a quantidade batem com este pedido.",
+      "approve": "Aprovar transferência concluída",
+      "sentOnly": "Só enviada: pedir prova concluída",
+      "reject": "Recusar prova",
+      "error": "Não foi possível salvar a revisão. Atualize e confira a prova mais recente."
+    },
+    "listingReview": {
+      "choiceLabel": "Decisão da revisão",
+      "title": "Está tudo certo?",
+      "yes": "Sim, confere",
+      "no": "Não, há um problema",
+      "endLabel": "Quando o evento termina?",
+      "endHint": "Use o horário local do evento ({zone}).",
+      "endShortcut": "{hours} h após o início",
+      "checked": "Conferi que o ingresso é do vendedor e pode ser transferido pela Ticketmaster. O evento, o assento e o preço batem com as provas, e todos os códigos de entrada estão ocultos.",
+      "approve": "Aprovar e publicar",
+      "publishing": "Publicando…",
+      "reasonLabel": "O que o vendedor precisa corrigir?",
+      "reasonHint": "O vendedor verá esta mensagem.",
+      "reasonPlaceholder": "Por exemplo, falta o número do assento na captura de tela.",
+      "reject": "Recusar anúncio",
+      "rejecting": "Recusando…",
+      "errors": {
+        "invalid_event_end": "Escolha um término depois do início e em até sete dias.",
+        "listing_already_reviewed_or_withdrawn": "Este anúncio já foi revisado ou removido. Atualize a lista.",
+        "event_date_changed_refresh_and_review": "A data do evento mudou. Atualize e confira a nova data.",
+        "invalid_evidence_or_ticket_type": "Confira os dois documentos e se este ingresso pode ser transferido.",
+        "event_too_soon": "Não há mais tempo suficiente para transferir este ingresso.",
+        "seller_onboarding_incomplete": "O vendedor precisa concluir a configuração da conta e dos repasses.",
+        "access_denied": "Entre com uma conta de administrador para revisar ingressos.",
+        "failed": "Não foi possível salvar a revisão. Confira os dados e tente novamente.",
+        "unconfirmed": "Não foi possível confirmar sua decisão. Atualize a lista antes de tentar de novo."
+      }
+    },
+    "eventReview": {
+      "reasonCount": "{count} caracteres · mínimo de {min} para recusar",
+      "holdToReject": "Continue pressionando para recusar…",
+      "rejectHint": "Para recusar, mantenha pressionado; o motivo é enviado ao promotor.",
+      "checklistTitle": "Checklist da revisão",
+      "checkTitle": "Título e descrição correspondem ao evento real, sem contatos nem links de pagamento externos.",
+      "checkDate": "Data, fuso horário e endereço do local estão corretos.",
+      "checkTiers": "Tipos de ingresso, preços e quantidades parecem corretos.",
+      "checkImages": "Capa e galeria são adequadas e pertencem a este evento."
+    },
+    "platformFees": {
+      "exampleTitle": "Exemplo: um ingresso de 100,00",
+      "exampleBuyerPays": "O cliente paga",
+      "exampleCommission": "Comissão",
+      "examplePromoterBase": "Base do repasse ao promotor",
+      "exampleNote": "Usa as porcentagens acima, antes de qualquer taxa de processamento ou imposto. Só novos promotores recebem estes valores."
+    },
+    "claims": {
+      "howTitle": "Como esta fila funciona",
+      "howProof": "Provas de transferência: o vendedor enviou evidências. Aprove só uma transferência concluída e aceita.",
+      "howDecide": "Precisa de decisão: os dois lados responderam ou o comprador nunca confirmou. Reembolse o comprador ou pague o vendedor.",
+      "howWaiting": "Aguardando o vendedor: ele tem 48 horas para responder antes de o comprador ser reembolsado automaticamente.",
+      "proofChip": "Prova aguardando revisão",
+      "transferEmail": "E-mail de transferência do comprador",
+      "order": "Pedido",
+      "quantity": "Quantidade",
+      "proofSent": "Prova enviada",
+      "buyerPaid": "O comprador pagou",
+      "openedOn": "Aberto em {date}",
+      "replyDue": "Resposta até {date}",
+      "emptyProof": "Os pedidos aparecem aqui quando um vendedor envia a prova de transferência de uma venda que precisa de conferência manual.",
+      "emptyDecide": "As reclamações chegam aqui quando comprador e vendedor discordam ou quando o comprador nunca confirma o recebimento.",
+      "emptyWaiting": "Quando um comprador relata um problema, a reclamação espera aqui até o vendedor responder.",
+      "title": "Reclamações de revenda",
+      "filterLabel": "Fila de revisão",
+      "queues": {
+        "all": "Todos",
+        "proof": "Provas de transferência",
+        "needs_review": "Precisa de decisão",
+        "awaiting_seller": "Aguardando o vendedor"
+      },
+      "clearOrder": "Ver todos os pedidos",
+      "unknownEvent": "Evento desconhecido",
+      "proofRule": "Aprove só uma transferência concluída e aceita. Enviar um convite não prova a entrega.",
+      "sellerProof": "Ver prova do vendedor",
+      "buyerProof": "Ver prova do comprador",
+      "eventDate": "Data do evento",
+      "seat": "Setor / assento",
+      "reasons": {
+        "transfer_not_received": "Transferência não recebida",
+        "turned_away": "Barrado na entrada",
+        "ticket_invalid": "Ingresso inválido",
+        "wrong_event": "Data ou evento errado",
+        "other": "Outro problema"
+      },
+      "autoProof": "Revisar a prova de transferência ou o aviso ao comprador",
+      "autoUnconfirmed": "O comprador nunca confirmou a transferência (revisão automática)",
+      "qrTicket": "Ingresso QR",
+      "platformTransfer": "Transferência na plataforma",
+      "buyerSays": "Comprador",
+      "sellerSays": "Vendedor",
+      "noReply": "Sem resposta",
+      "summary": "Resumo",
+      "suggestRefund": "Sugestão: reembolsar o comprador",
+      "suggestPay": "Sugestão: pagar o vendedor",
+      "earlier": "Relato anterior, decidido a favor do vendedor antes do envio do ingresso: “{description}”",
+      "earlierNote": "Nota da decisão: {note}",
+      "proofState": {
+        "missing": "O vendedor não enviou a prova de transferência. “Pagar vendedor” encerra este relato e dá a ele até 24 horas para transferir o ingresso e enviá-la. Se não fizer isso, o comprador é reembolsado.",
+        "notApproved": "A prova de transferência não foi aprovada. “Pagar vendedor” encerra este relato, mas o dinheiro fica retido até a prova ser aprovada.",
+        "notified": "A prova de transferência foi aprovada e o comprador foi avisado por e-mail.",
+        "notNotified": "A prova de transferência foi aprovada, mas o e-mail do comprador não foi entregue. “Pagar vendedor” libera a venda sem esse aviso, então fale antes com o comprador."
+      },
+      "waitingRule": "Se o vendedor não responder em 48 horas, o comprador é reembolsado automaticamente."
+    },
+    "tocktrade": {
+      "emptyFiltered": "Nada neste filtro.",
+      "emptySales": "As vendas aparecem aqui quando um comprador paga. Pagamentos expirados ficam ocultos.",
+      "emptyListings": "Os anúncios aparecem aqui quando um vendedor envia um ingresso.",
+      "proofNotices": "Prova e avisos",
+      "reviewListings": "Revisar anúncios",
+      "payoutFailed": "O repasse da Stripe falhou, nova tentativa em andamento: {reason}",
+      "payoutsOff": "Retido: os repasses da Stripe estão desativados",
+      "proofReview": "Revisão da prova: {status}",
+      "proofStatus": {
+        "none": "não enviada",
+        "pending": "pendente",
+        "approved": "aprovada",
+        "sent_only": "só enviada, falta prova concluída",
+        "rejected": "recusada"
+      },
+      "sellerNotified": "Vendedor avisado: {done, select, yes {sim} other {pendente}}",
+      "buyerNotified": "Aviso ao comprador: {status, select, delivered {entregue} waived {não entregue, liberado por um administrador} pending {pendente} other {{status}}}",
+      "dispute": "Disputa na Stripe: {status}",
+      "refund": "Reembolso: {status}",
+      "sellerProof": "Prova do vendedor",
+      "buyerProof": "Prova do comprador",
+      "showAll": "Ver tudo",
+      "needsYou": "Precisa de você agora",
+      "reviewClaims": "Revisar reclamações",
+      "checkDates": "Conferir datas",
+      "answerSupport": "Responder ao suporte"
+    },
+    "verification": {
+      "emptyBody": "Novos anúncios aparecem aqui quando o vendedor envia o ingresso e o comprovante de compra.",
+      "toReview": "{count, plural, one {# para revisar} other {# para revisar}}",
+      "emailVerified": "E-mail verificado",
+      "emailUnverified": "E-mail não verificado",
+      "title": "Anúncios para revisar",
+      "first100": "Mostrando os 100 primeiros.",
+      "seat": "Setor / assento",
+      "price": "Preço pedido",
+      "seller": "Vendedor",
+      "unknown": "Desconhecido",
+      "missing": "Ausente",
+      "proofTitle": "Confira as provas do vendedor",
+      "proofBody": "Compare os dois documentos com o anúncio: evento, assento, preço e número do pedido precisam bater. A Ticketmaster não verificou este anúncio.",
+      "viewTicket": "Ver ingresso",
+      "viewReceipt": "Ver comprovante de compra",
+      "orderNumber": "Número do pedido na Ticketmaster",
+      "originalPrice": "Preço original",
+      "sellerEmail": "E-mail do vendedor",
+      "category": "Categoria"
+    },
+    "refunds": {
+      "oldestFirst": "Primeiro vêm os reembolsos que falharam, depois as solicitações mais antigas. Nada é reembolsado até você aprovar. Se o pedido usou TockCredit, parte volta como crédito. A taxa de serviço não é reembolsável, a menos que a opção esteja ativada.",
+      "pendingChip": "Aguardando revisão",
+      "failedChip": "Reembolso falhou",
+      "failedReason": "Motivo: {reason}",
+      "failedHint": "O cliente ainda não recebeu o dinheiro de volta. Antes de tentar de novo, verificamos se o Stripe já não aceitou este reembolso.",
+      "retry": "Tentar de novo",
+      "howTitle": "Como funcionam os reembolsos",
+      "approveStarts": "Ao aprovar, o reembolso começa.",
+      "order": "Pedido",
+      "customerEmail": "E-mail do cliente"
+    },
+    "adminEvents": {
+      "needsActionTitle": "Precisa da sua ação",
+      "needsActionBody": "Primeiro os pedidos de cancelamento (as vendas ficam pausadas até você decidir), depois os eventos em revisão.",
+      "otherTitle": "Todos os outros eventos"
+    },
+    "tockmission": {
+      "referrers": "Indicadores",
+      "totalsNote": "Os totais somam todos os indicadores abaixo, em USD. {held, plural, =0 {Nenhum ganho recente está retido.} one {# ganho recente está retido.} other {# ganhos recentes estão retidos.}}",
+      "showBreakdown": "Como foi calculado"
+    },
+    "support": {
+      "filterLabel": "Status do chamado",
+      "unread": "Nova resposta",
+      "emptyActive": "Novos pedidos de suporte aparecem aqui. Os chamados resolvidos e fechados ficam nos próprios filtros.",
+      "unreadCount": "{count} não lidos",
+      "unassignedCount": "{count} sem responsável nesta lista"
+    },
+    "venues": {
+      "deleteHint": "Mantenha Excluir pressionado para remover “{name}” de vez. Não dá para desfazer."
+    },
+    "home": {
+      "attentionTitle": "Precisa de atenção",
+      "attentionClear": "Nada pendente: nenhum promotor para aprovar, reembolso, pedido de cancelamento ou chamado de suporte aberto.",
+      "attention": {
+        "promoters": "promotores para aprovar",
+        "refunds": "reembolsos para analisar",
+        "cancellations": "pedidos de cancelamento",
+        "support": "chamados de suporte abertos"
+      },
+      "overviewTitle": "Visão geral",
+      "queuesTitle": "Filas e ferramentas",
+      "queuesBody": "Abra uma fila para revisar e decidir. Decisões que movem dinheiro ou não podem ser desfeitas pedem que você mantenha pressionado."
+    },
+    "payouts": {
+      "body": "Adicione sua identidade e seus dados bancários na Stripe para receber pelas suas vendas. Nós nunca os vemos."
+    },
+    "repayment": {
+      "success": {
+        "title": "Pagamento recebido",
+        "body": "Seu saldo é atualizado assim que o Stripe confirmar o pagamento, normalmente em menos de um minuto."
+      },
+      "cancelled": {
+        "title": "Pagamento cancelado",
+        "body": "Nada foi cobrado. Você pode pagar seu saldo quando quiser."
+      }
+    }
+  }
+}

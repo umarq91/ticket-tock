@@ -1,0 +1,4822 @@
+{
+  "info": {
+    "name": "Ticket-Tock backend handoff",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Current working-tree source inventory. Configure baseUrl and tokens. Does not assert deployment or runtime verification. Server-service requests are backend references and must not be called by the app. Some routes intentionally require website cookies or service signatures."
+  },
+  "variable": [
+    {
+      "key": "accessToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    },
+    {
+      "key": "earningId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "email",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "eventEndsAtLocal",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "eventId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "eventStartsAt",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "evidenceDataUrl",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "kind",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "listingId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "memberId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "newPassword",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "nextauth",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "notificationId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "orderId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "password",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "publicId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "purchaseEvidenceDataUrl",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "refreshToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "refundId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "requestId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "resetToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "sellerEvidenceAt",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "side",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "slug",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "ticketId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "ticketTierId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "ticketmasterOrderReference",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "userId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "venueId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "verificationToken",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Shared and website",
+      "item": [
+        {
+          "name": "DELETE /api/account/delete",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/account/delete",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/delete/route.ts\nBearer or website session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"confirmation\": \"DELETE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/account/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/account/export",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/export/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/account/password",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/account/password",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/password/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/account/profile",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/account/profile",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/profile/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/account",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/account",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/account/sign-out-everywhere",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/account/sign-out-everywhere",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/account/sign-out-everywhere/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/admin/early-payouts/[requestId]/review",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/admin/early-payouts/{{requestId}}/review",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/early-payouts/[requestId]/review/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/events/[eventId]/cancellation-request",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/events/{{eventId}}/cancellation-request",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/events/[eventId]/cancellation-request/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/events/[eventId]/review",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/events/{{eventId}}/review",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/events/[eventId]/review/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/external-resale-claims/[orderId]",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/external-resale-claims/{{orderId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-claims/[orderId]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": \"refund_buyer\",\n  \"note\": \"Example claim review note\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/admin/external-resale-listings/[listingId]/date-check",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/external-resale-listings/{{listingId}}/date-check",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-listings/[listingId]/date-check/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": \"keep_seller_time\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/admin/external-resale-listings/[listingId]/evidence/[kind]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/external-resale-listings/{{listingId}}/evidence/{{kind}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-listings/[listingId]/evidence/[kind]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/external-resale-listings/[listingId]/review",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/external-resale-listings/{{listingId}}/review",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-listings/[listingId]/review/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": \"approve\",\n  \"checkedEvidence\": true,\n  \"reviewedStartsAt\": \"{{eventStartsAt}}\",\n  \"endsAtLocal\": \"{{eventEndsAtLocal}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/admin/external-resale-listings/[listingId]/unpublish",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/external-resale-listings/{{listingId}}/unpublish",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-listings/[listingId]/unpublish/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"reason\": \"Example removal reason\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/admin/external-resale-orders/[orderId]/evidence/[side]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/external-resale-orders/{{orderId}}/evidence/{{side}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-orders/[orderId]/evidence/[side]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/external-resale-orders/[orderId]/review",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/external-resale-orders/{{orderId}}/review",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/external-resale-orders/[orderId]/review/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": \"approved\",\n  \"evidenceAt\": \"{{sellerEvidenceAt}}\",\n  \"note\": \"Completed transfer independently checked\",\n  \"matched\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/admin/platform-fees",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/platform-fees",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/platform-fees/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/admin/platform-fees",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/admin/platform-fees",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/platform-fees/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/promoters/[userId]/adjustments",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/promoters/{{userId}}/adjustments",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/promoters/[userId]/adjustments/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/admin/promoters/[userId]/review",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/admin/promoters/{{userId}}/review",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/promoters/[userId]/review/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/admin/refunds/[refundId]/review",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/admin/refunds/{{refundId}}/review",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/refunds/[refundId]/review/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/admin/refunds",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/refunds",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/refunds/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/admin/tockmission/earnings/[earningId]",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/admin/tockmission/earnings/{{earningId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/admin/tockmission/earnings/[earningId]/route.ts\nWebsite session\nFeature references: TOCKMISSION_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/forgot-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/forgot-password",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/forgot-password/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/oauth-intent",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/oauth-intent",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/oauth-intent/route.ts\nInspect source (public, token possession or service guard)\nFeature references: PRIMARY_TICKETING_ENABLED, TOCKMISSION_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/register",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/register",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/register/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/reset-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/reset-password",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/reset-password/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/send-verification",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/send-verification",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/send-verification/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/auth/verify-email",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/verify-email",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/auth/verify-email/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/checkout/reserve",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/checkout/reserve",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/checkout/reserve/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/checkout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/checkout",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/checkout/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/checkout/session",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/checkout/session",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/checkout/session/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/checkout/status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/checkout/status",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/checkout/status/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/events/[slug]/cover",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/events/{{slug}}/cover",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/events/[slug]/cover/route.tsx\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/location",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/location",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/location/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/location",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/location",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/location/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PUT /api/location",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/location",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/location/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/location/search",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/location/search",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/location/search/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mapbox/locations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mapbox/locations",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mapbox/locations/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mapbox/search",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mapbox/search",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mapbox/search/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/notifications/read",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/notifications/read",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/notifications/read/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ids\": [\n    \"{{notificationId}}\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/notifications",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/notifications",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/notifications/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/orders/[orderId]/refund",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/orders/{{orderId}}/refund",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/orders/[orderId]/refund/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/orders/[orderId]/status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/orders/{{orderId}}/status",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/orders/[orderId]/status/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/preferences/locale",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/preferences/locale",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/preferences/locale/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter-leads",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter-leads",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter-leads/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/check-in/events/[eventId]/check-ins",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/check-in/events/{{eventId}}/check-ins",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/check-in/events/[eventId]/check-ins/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/check-in/events/[eventId]/check-ins",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/check-in/events/{{eventId}}/check-ins",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/check-in/events/[eventId]/check-ins/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/check-in/events/[eventId]/door-list",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/check-in/events/{{eventId}}/door-list",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/check-in/events/[eventId]/door-list/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/check-in",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/check-in",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/check-in/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/connect/onboarding",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/connect/onboarding/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/connect/refresh",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/connect/refresh",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/connect/refresh/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/connect/return",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/connect/return",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/connect/return/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/events/[eventId]/cancel",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/cancel",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/cancel/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events/[eventId]/cancel",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/cancel",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/cancel/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events/[eventId]/images/presign",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/images/presign",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/images/presign/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/promoter/events/[eventId]/images",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/images",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/images/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events/[eventId]/images",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/images",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/images/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/events/[eventId]/resale",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/resale",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/resale/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/promoter/events/[eventId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/events/[eventId]/schedule",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/schedule",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/schedule/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events/[eventId]/submit",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/submit",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/submit/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/events/[eventId]/ticket-stages",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/ticket-stages",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/ticket-stages/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/promoter/events/[eventId]/ticket-tiers/[ticketTierId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/ticket-tiers/{{ticketTierId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/ticket-tiers/[ticketTierId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/events/[eventId]/ticket-tiers/[ticketTierId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/ticket-tiers/{{ticketTierId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/ticket-tiers/[ticketTierId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/events/[eventId]/ticket-tiers",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/ticket-tiers",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/ticket-tiers/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events/[eventId]/ticket-tiers",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/ticket-tiers",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/ticket-tiers/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/events/[eventId]/tickets-remaining",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/events/{{eventId}}/tickets-remaining",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/[eventId]/tickets-remaining/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/events",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/events",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/events",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/events",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/events/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/finance/early-payout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/finance/early-payout",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/finance/early-payout/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/finance/repay",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/finance/repay",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/finance/repay/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/promoter/team/members/[memberId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/promoter/team/members/{{memberId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/team/members/[memberId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/team/members/[memberId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/team/members/{{memberId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/team/members/[memberId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/team/members",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/team/members",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/team/members/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/team",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/team",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/team/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/team",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/team",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/team/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/promoter/venues/[venueId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/promoter/venues/{{venueId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/venues/[venueId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/venues/[venueId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/venues/{{venueId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/venues/[venueId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/promoter/venues/[venueId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/promoter/venues/{{venueId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/venues/[venueId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/promoter/venues",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/promoter/venues",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/venues/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/promoter/venues",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/promoter/venues",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/promoter/venues/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/push/subscriptions",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/push/subscriptions",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/push/subscriptions/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/push/subscriptions",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/push/subscriptions",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/push/subscriptions/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/push/test",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/push/test",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/push/test/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/resale/checkout/session",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/resale/checkout/session",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/checkout/session/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/resale/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/resale/connect/onboarding",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/connect/onboarding/route.ts\nWebsite session\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/resale/connect/refresh",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/resale/connect/refresh",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/connect/refresh/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/resale/connect/return",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/resale/connect/return",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/connect/return/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/resale/listings/[listingId]/reserve",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/resale/listings/{{listingId}}/reserve",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/listings/[listingId]/reserve/route.ts\nWebsite session\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/resale/listings/[listingId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/resale/listings/{{listingId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/listings/[listingId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/resale/listings/[listingId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/resale/listings/{{listingId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/listings/[listingId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/resale/listings",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/resale/listings",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/resale/listings/route.ts\nWebsite session\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/support/tickets/[ticketId]/messages",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/support/tickets/{{ticketId}}/messages",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/[ticketId]/messages/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/support/tickets/[ticketId]/messages",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/support/tickets/{{ticketId}}/messages",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/[ticketId]/messages/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/support/tickets/[ticketId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/support/tickets/{{ticketId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/[ticketId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/support/tickets/[ticketId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/support/tickets/{{ticketId}}",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/[ticketId]/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/support/tickets",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/support/tickets",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/support/tickets",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/support/tickets",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/support/tickets/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/team/accept",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/team/accept",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/team/accept/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/team/select",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/team/select",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/team/select/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/team/select",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/team/select",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/team/select/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/tickets/[publicId]/qr",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/tickets/{{publicId}}/qr",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tickets/[publicId]/qr/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/tockmission/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/tockmission/connect/onboarding",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tockmission/connect/onboarding/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/tockmission/connect/refresh",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/tockmission/connect/refresh",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tockmission/connect/refresh/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/tockmission/connect/return",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/tockmission/connect/return",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tockmission/connect/return/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/tockmission",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/tockmission",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tockmission/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/tockmission/withdraw",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/tockmission/withdraw",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/tockmission/withdraw/route.ts\nWebsite session\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Server services — not app calls",
+      "item": [
+        {
+          "name": "GET /api/cron/external-resale",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/external-resale",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/external-resale/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/notifications",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/notifications",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/notifications/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/release-reservations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/release-reservations",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/release-reservations/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/cron/release-reservations",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/cron/release-reservations",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/release-reservations/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/reseller-payouts",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/reseller-payouts",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/reseller-payouts/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/tockcredit-reminders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/tockcredit-reminders",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/tockcredit-reminders/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/tockmission",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/tockmission",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/tockmission/route.ts\nInspect source (public, token possession or service guard)\nFeature references: TOCKMISSION_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/cron/translations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cron/translations",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/cron/translations/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/health/database",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/health/database",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/health/database/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/health/redis",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/health/redis",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/health/redis/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/internal/pricing/run",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/internal/pricing/run",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/pricing/run/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/internal/pricing/run",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/internal/pricing/run",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/pricing/run/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/internal/reservations/release",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/internal/reservations/release",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/reservations/release/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/internal/reservations/release",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/internal/reservations/release",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/reservations/release/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/internal/settlements/run",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/internal/settlements/run",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/settlements/run/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/internal/settlements/run",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/internal/settlements/run",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/internal/settlements/run/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/stripe/connect-webhook",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/stripe/connect-webhook",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/stripe/connect-webhook/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/stripe/webhook",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/stripe/webhook",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/stripe/webhook/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mobile",
+      "item": [
+        {
+          "name": "PATCH /api/mobile/account/password",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/account/password",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/account/password/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"currentPassword\": \"{{password}}\",\n  \"newPassword\": \"{{newPassword}}\",\n  \"confirmPassword\": \"{{newPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/account/profile",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/account/profile",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/account/profile/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Example User\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/account/send-verification",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/account/send-verification",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/account/send-verification/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/account/tock-credit",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/account/tock-credit",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/account/tock-credit/route.ts\nBearer (may be optional on public reads)\nFeature references: PRICE_DROP_GUARANTEE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/admin/early-payouts/[requestId]/review",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/admin/early-payouts/{{requestId}}/review",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/early-payouts/[requestId]/review/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/early-payouts",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/early-payouts",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/early-payouts/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/admin/events/[eventId]/review",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/admin/events/{{eventId}}/review",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/events/[eventId]/review/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/events/[eventId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/events/{{eventId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/events/[eventId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/events",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/events",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/events/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/admin/promoters/[userId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/admin/promoters/{{userId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/promoters/[userId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/promoters",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/promoters",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/promoters/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/admin/refunds/[refundId]/review",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/admin/refunds/{{refundId}}/review",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/refunds/[refundId]/review/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/refunds",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/refunds",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/refunds/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/resale/listings",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/resale/listings",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/resale/listings/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/admin/resale/orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/admin/resale/orders",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/admin/resale/orders/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/apple",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/apple",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/apple/route.ts\nInspect source (public, token possession or service guard)\nFeature references: PRIMARY_TICKETING_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/forgot-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/forgot-password",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/forgot-password/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/google",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/google",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/google/route.ts\nInspect source (public, token possession or service guard)\nFeature references: PRIMARY_TICKETING_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/auth/me",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/auth/me",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/me/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/refresh",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/refresh",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/refresh/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/register",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/register",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/register/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Example User\",\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\",\n  \"confirmPassword\": \"{{password}}\",\n  \"role\": \"customer\",\n  \"acceptedTerms\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/reset-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/reset-password",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/reset-password/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"{{resetToken}}\",\n  \"password\": \"{{password}}\",\n  \"confirmPassword\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/send-verification",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/send-verification",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/send-verification/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/signin",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/signin",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/signin/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/signout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/signout",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/signout/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/auth/verify-email",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/auth/verify-email",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/auth/verify-email/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"{{verificationToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/checkout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/checkout",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/checkout/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/dashboard",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/dashboard",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/dashboard/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/events/[slug]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/events/{{slug}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/events/[slug]/route.ts\nInspect source (public, token possession or service guard)\nFeature references: PRICE_DROP_GUARANTEE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/events/directory",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/events/directory",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/events/directory/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/events",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/events",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/events/route.ts\nInspect source (public, token possession or service guard)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/features",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/features",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/features/route.ts\nInspect source (public, token possession or service guard)\nFeature references: EXTERNAL_RESALE_ENABLED, PRICE_DROP_GUARANTEE_ENABLED, PRIMARY_TICKETING_ENABLED, RESALE_ENABLED, TOCKMISSION_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/mapbox/search",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/mapbox/search",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/mapbox/search/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/connect/onboarding",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/connect/onboarding/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events/[eventId]/cancel",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/cancel",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/cancel/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events/[eventId]/images/presign",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/images/presign",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/images/presign/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events/[eventId]/images",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/images",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/images/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/promoter/events/[eventId]/resale",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/resale",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/resale/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/mobile/promoter/events/[eventId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/promoter/events/[eventId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/promoter/events/[eventId]/schedule",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/schedule",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/schedule/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events/[eventId]/submit",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/submit",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/submit/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/promoter/events/[eventId]/ticket-stages",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/ticket-stages",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/ticket-stages/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/promoter/events/[eventId]/ticket-tiers/[ticketTierId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/ticket-tiers/{{ticketTierId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/ticket-tiers/[ticketTierId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events/[eventId]/ticket-tiers",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/ticket-tiers",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/ticket-tiers/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/promoter/events/[eventId]/tickets-remaining",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/promoter/events/{{eventId}}/tickets-remaining",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/[eventId]/tickets-remaining/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/events",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/events",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/events/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/finance/early-payout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/finance/early-payout",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/finance/early-payout/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/promoter/finance/repay",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/promoter/finance/repay",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/finance/repay/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/promoter/finance",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/promoter/finance",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/finance/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/promoter/payouts",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/promoter/payouts",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/promoter/payouts/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/mobile/push/subscriptions",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/mobile/push/subscriptions",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/push/subscriptions/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/push/subscriptions",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/push/subscriptions",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/push/subscriptions/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/checkout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/checkout",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/checkout/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/connect/onboarding",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/connect/onboarding/route.ts\nBearer (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"countryCode\": \"MX\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/connect",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/connect",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/connect/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/event-suggestions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/event-suggestions",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/event-suggestions/route.ts\nBearer (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/events/[slug]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/events/{{slug}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/events/[slug]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/external-listings/[listingId]/checkout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings/{{listingId}}/checkout",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/[listingId]/checkout/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"locale\": \"es-MX\",\n  \"confirmedEventStartsAt\": \"{{eventStartsAt}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/mobile/resale/external-listings/[listingId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings/{{listingId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/[listingId]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/external-listings/[listingId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings/{{listingId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/[listingId]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/resale/external-listings/[listingId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings/{{listingId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/[listingId]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"pricingStrategy\": \"fixed_price\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/external-listings",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED, PRIMARY_TICKETING_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/external-listings",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/external-listings",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-listings/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED, PRIMARY_TICKETING_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"platform\": \"ticketmaster\",\n  \"deliveryMethod\": \"platform_transfer\",\n  \"nameLockedToBuyer\": false,\n  \"isFootballMatch\": false,\n  \"transferEligible\": true,\n  \"sellerOwnsTicket\": true,\n  \"event\": {\n    \"name\": \"Example concert\",\n    \"venueName\": \"Example venue\",\n    \"city\": \"Ciudad de México\",\n    \"countryCode\": \"MX\",\n    \"startsAt\": \"{{eventStartsAt}}\",\n    \"timeZone\": \"America/Mexico_City\",\n    \"category\": \"concerts\"\n  },\n  \"ticketLabel\": \"Section A, Row 1, Seat 1\",\n  \"currency\": \"MXN\",\n  \"acquisitionPrice\": 20000,\n  \"listingPrice\": 10000,\n  \"pricingStrategy\": \"fixed_price\",\n  \"platformOrderReference\": \"{{ticketmasterOrderReference}}\",\n  \"verificationEvidence\": {\n    \"ticketScreenshot\": \"{{evidenceDataUrl}}\",\n    \"purchaseEvidence\": \"{{purchaseEvidenceDataUrl}}\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/external-orders/[orderId]/actions",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/external-orders/{{orderId}}/actions",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-orders/[orderId]/actions/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"mark_sent\",\n  \"evidence\": \"{{evidenceDataUrl}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/external-orders/[orderId]/payment-status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/external-orders/{{orderId}}/payment-status",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-orders/[orderId]/payment-status/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/external-orders/[orderId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/external-orders/{{orderId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-orders/[orderId]/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/external-orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/external-orders",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/external-orders/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/feed",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/feed",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/feed/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/listings/[listingId]/reserve",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/listings/{{listingId}}/reserve",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/listings/[listingId]/reserve/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "DELETE /api/mobile/resale/listings/[listingId]",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/mobile/resale/listings/{{listingId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/listings/[listingId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/resale/listings/[listingId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/resale/listings/{{listingId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/listings/[listingId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/listings",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/listings",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/listings/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/resale/listings",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/resale/listings",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/listings/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/market",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/market",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/market/route.ts\nBearer or website session (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/resale/venue-search",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/resale/venue-search",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/resale/venue-search/route.ts\nBearer (may be optional on public reads)\nFeature references: EXTERNAL_RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/scanner/check-in",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/scanner/check-in",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/scanner/check-in/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/scanner/events/[eventId]/check-ins",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/scanner/events/{{eventId}}/check-ins",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/scanner/events/[eventId]/check-ins/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/scanner/events/[eventId]/check-ins",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/scanner/events/{{eventId}}/check-ins",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/scanner/events/[eventId]/check-ins/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/scanner/events/[eventId]/door-list",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/scanner/events/{{eventId}}/door-list",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/scanner/events/[eventId]/door-list/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/scanner/events",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/scanner/events",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/scanner/events/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/support/tickets/[ticketId]/messages",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/support/tickets/{{ticketId}}/messages",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/support/tickets/[ticketId]/messages/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Here is an update about my ticket.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/mobile/support/tickets/[ticketId]",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/support/tickets/{{ticketId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/support/tickets/[ticketId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "PATCH /api/mobile/support/tickets/[ticketId]",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/mobile/support/tickets/{{ticketId}}",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/support/tickets/[ticketId]/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/support/tickets",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/support/tickets",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/support/tickets/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/support/tickets",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/support/tickets",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/support/tickets/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"subject\": \"Help with my ticket\",\n  \"category\": \"ticket_purchase\",\n  \"message\": \"Please help me with my ticket transfer.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/mobile/teams",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/teams",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/teams/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/tickets/[publicId]/qr",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/tickets/{{publicId}}/qr",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/tickets/[publicId]/qr/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/tickets",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/tickets",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/tickets/route.ts\nBearer (may be optional on public reads)\nFeature references: RESALE_ENABLED\nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/tockmission/connect/onboarding",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/tockmission/connect/onboarding",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/tockmission/connect/onboarding/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "GET /api/mobile/tockmission",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/mobile/tockmission",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/tockmission/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        },
+        {
+          "name": "POST /api/mobile/tockmission/withdraw",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/mobile/tockmission/withdraw",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "description": "app/api/mobile/tockmission/withdraw/route.ts\nBearer (may be optional on public reads)\nFeature references: \nRead MOBILE_API_AUDIT.md for conditions and API_SOURCE_CATALOG.json for source contracts. Examples contain placeholders. No requests run automatically."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "colors": {
+    "background": "#08090b",
+    "surface": "#141517",
+    "foreground": "#fff",
+    "muted": "#b9bbbf",
+    "line": "#333438",
+    "lime": "#c7ff1a",
+    "warning": "#ffbf61",
+    "danger": "#ff9292"
+  },
+  "fonts": {
+    "display": "Anton",
+    "body": "Inter",
+    "numbers": "Geist Mono"
+  },
+  "spacingUnit": 4,
+  "gutters": [
+    16,
+    24,
+    32
+  ],
+  "control": {
+    "webMinHeight": 46,
+    "radius": 6,
+    "border": "#636468",
+    "disabledOpacity": 0.55,
+    "primaryHover": "#d6ff55",
+    "secondaryHover": "#222326"
+  },
+  "ticket": {
+    "radius": 10,
+    "stackAtWebPx": 736
+  },
+  "motion": {
+    "buttonMs": 140,
+    "dateMs": 180,
+    "easing": [
+      0.2,
+      0.75,
+      0.2,
+      1
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "UiDiscovery": {
+    "trust": {
+      "label": "Por que comprar aqui",
+      "reviewed": "Toda oferta é revisada pela nossa equipe",
+      "transfer": "Transferência oficial pela Ticketmaster",
+      "held": "O vendedor só recebe depois do evento"
+    },
+    "filters": {
+      "sortLabel": "Ordenar ingressos",
+      "budgetLabel": "Preço total máximo",
+      "anyPrice": "Qualquer preço",
+      "upTo": "Até {price}",
+      "active": "Filtros ativos",
+      "remove": "Remover filtro: {label}",
+      "clearAll": "Limpar tudo",
+      "query": "“{q}”",
+      "showing": "Mostrando {from}–{to} de {total}",
+      "budgetNote": "O filtro de orçamento inclui apenas ingressos com preço em MXN.",
+      "open": "Filtros"
+    },
+    "board": {
+      "viewLabel": "Quais ingressos mostrar",
+      "all": "Todos nesta página",
+      "saved": "Salvos",
+      "savedHint": "Os ingressos salvos ficam guardados só neste dispositivo.",
+      "today": "Hoje",
+      "tomorrow": "Amanhã",
+      "transfer": "Transferência Ticketmaster",
+      "total": "Total"
+    },
+    "steps": {
+      "title": "Como o TockTrade funciona",
+      "buy": {
+        "title": "Compre pelo nosso checkout",
+        "body": "Escolha um ingresso e pague no checkout seguro da Ticket-Tock. O preço que você vê já inclui a taxa de serviço."
+      },
+      "transfer": {
+        "title": "Receba na Ticketmaster",
+        "body": "O vendedor transfere o ingresso para a sua conta Ticketmaster em até 24 horas depois do seu pagamento, e sempre antes de o evento começar."
+      },
+      "protect": {
+        "title": "Protegido até depois do show",
+        "body": "Seguramos o dinheiro do vendedor até depois do evento. Se o ingresso não chegar ou não funcionar, informe o problema e analisamos antes de qualquer pagamento."
+      }
+    },
+    "empty": {
+      "reset": "Redefinir filtros"
+    },
+    "faq": {
+      "title": "Dúvidas antes de comprar",
+      "price": {
+        "q": "O que está incluído no preço?",
+        "a": "O preço de cada ingresso é o total que você paga, já com a taxa de serviço da Ticket-Tock. Na página do evento você vê o preço do ingresso e a taxa de serviço separados antes de ir para o checkout."
+      },
+      "delivery": {
+        "q": "Como recebo meu ingresso?",
+        "a": "Depois que você paga, o vendedor transfere o ingresso para a sua conta Ticketmaster. Ele tem 24 horas a partir do pagamento e, no máximo, até 30 minutos antes do início do evento. Se não enviar a tempo, você é reembolsado automaticamente."
+      },
+      "hold": {
+        "q": "O ingresso fica reservado enquanto pago?",
+        "a": "Sim. Ao iniciar o checkout, o ingresso fica reservado para você por 30 minutos, para ninguém mais comprá-lo enquanto você paga."
+      },
+      "date": {
+        "q": "Por que preciso confirmar a data?",
+        "a": "Antes do checkout mostramos a data e o horário do evento e pedimos que você confirme que batem com o ingresso que quer. Sem essa confirmação não abrimos o checkout, o que ajuda a evitar a compra para a sessão errada."
+      },
+      "cutoff": {
+        "q": "Até quando posso comprar?",
+        "a": "Ingressos entregues por transferência da Ticketmaster deixam de ser vendidos 1 hora antes do início do evento, para dar tempo de o vendedor enviar."
+      },
+      "problem": {
+        "q": "E se algo der errado?",
+        "a": "Informe o problema em Minhas compras e vendas. Você pode relatar uma transferência que não chegou antes do evento, e problemas na entrada, como ser barrado, até 24 horas depois do início. Um relato suspende o pagamento ao vendedor até a decisão, e o vendedor tem 48 horas para responder."
+      },
+      "direct": {
+        "q": "Posso pagar direto ao vendedor?",
+        "a": "Não. Pague só pelo checkout da Ticket-Tock: é isso que mantém seu dinheiro protegido. Nunca envie dinheiro a um vendedor nem compre capturas de tela ou QR codes encaminhados. Nossa revisão manual reduz o risco, mas não é uma verificação da emissora do ingresso."
+      },
+      "sell": {
+        "q": "Como funciona vender?",
+        "a": "Anuncie um ingresso Ticketmaster elegível com a sua comprovação. Nossa equipe revisa antes de publicar. Quando vender, você transfere na Ticketmaster e recebe depois do evento, quando termina o período de proteção e qualquer relato é resolvido."
+      }
+    },
+    "offer": {
+      "lowest": "Menor preço",
+      "yours": "Seu anúncio",
+      "selected": "Selecionado",
+      "compare": "Os preços incluem a taxa de serviço. Escolha um para ver os detalhes.",
+      "summary": "Seu ingresso",
+      "ticketPrice": "Preço do ingresso",
+      "serviceCharge": "Taxa de serviço",
+      "total": "Total",
+      "totalNote": "Este é o valor total cobrado no checkout.",
+      "salesClose": "Vendas encerram",
+      "sendBy": "O vendedor envia",
+      "sendByValue": "Em 24 h após o pagamento, no máximo {time}",
+      "afterTitle": "O que acontece depois de pagar",
+      "pay": {
+        "title": "Seu ingresso fica reservado enquanto você paga",
+        "body": "O checkout reserva o ingresso para você por 30 minutos. Primeiro você confirma a data do evento e depois paga com segurança."
+      },
+      "send": {
+        "title": "O vendedor envia pela Ticketmaster",
+        "body": "Ele tem 24 horas a partir do seu pagamento e, no máximo, até {time}. Se não enviar a tempo, você é reembolsado automaticamente."
+      },
+      "accept": {
+        "title": "Você aceita na Ticketmaster",
+        "body": "Aceite a transferência na sua conta Ticketmaster. Confirmar o recebimento na Ticket-Tock é opcional."
+      },
+      "protect": {
+        "title": "Seu dinheiro continua protegido",
+        "body": "O vendedor só recebe depois do evento. Se o ingresso não chegar ou não funcionar, informe em Minhas compras e vendas.",
+        "short": "O vendedor só recebe depois do evento."
+      },
+      "qr": {
+        "title": "Você recebe o QR code na Ticket-Tock",
+        "body": "O QR code do ingresso chega para você na Ticket-Tock logo depois do pagamento."
+      },
+      "redirecting": "Levando você ao checkout…",
+      "all": "Todos os ingressos do evento",
+      "refund": "Se não enviar a tempo, você é reembolsado automaticamente."
+    },
+    "loading": {
+      "label": "Carregando ingressos"
+    },
+    "browse": "Ver ingressos"
+  }
+}

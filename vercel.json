@@ -1,0 +1,45 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "claude-*": false
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/internal/pricing/run",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/cron/release-reservations",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/internal/settlements/run",
+      "schedule": "17 * * * *"
+    },
+    {
+      "path": "/api/cron/reseller-payouts",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/cron/external-resale",
+      "schedule": "*/10 * * * *"
+    },
+    {
+      "path": "/api/cron/notifications",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/translations",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/cron/tockmission",
+      "schedule": "23 * * * *"
+    },
+    {
+      "path": "/api/cron/tockcredit-reminders",
+      "schedule": "41 14 * * *"
+    }
+  ]
+}

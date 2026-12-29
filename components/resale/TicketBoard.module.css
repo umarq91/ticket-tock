@@ -1,0 +1,113 @@
+.row {
+  --gap: clamp(.875rem, 1.6vw, 1.5rem);
+  --stub: 13rem;
+  display: grid;
+  width: 100%;
+  grid-template-columns: clamp(5rem, 8vw, 7rem) 8.25rem minmax(0,1fr) 15% var(--stub);
+  grid-template-areas: "art date event section price";
+  gap: var(--gap);
+  align-items: center;
+  position: relative;
+  padding: .875rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  text-align: left;
+  overflow-wrap: anywhere;
+  transition: border-color 170ms ease, background-color 170ms ease;
+}
+.print { grid-area: art; aspect-ratio: 1; border-radius: 5px; }
+.when { grid-area: date; display: grid; gap: .2rem; justify-items: start; }
+.event { grid-area: event; }
+.section { grid-area: section; color: var(--muted); font-size: .9rem; }
+.price {
+  grid-area: price;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: .15rem;
+  padding-right: 3.25rem;
+  position: relative;
+  font-size: 1.3rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  border-left: 1px dashed #68696b;
+  padding-left: .75rem;
+}
+.priceLabel {
+  color: var(--muted);
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.currency { color: var(--muted); font-size: .8rem; font-weight: 700; }
+.price::before, .price::after {
+  content: "";
+  position: absolute;
+  width: 1.125rem;
+  height: 1.125rem;
+  left: calc(-.5625rem - .5px);
+  border-radius: 50%;
+  background: var(--background);
+  border: 1px solid var(--line);
+}
+.price::before { top: -1.5rem; }
+.price::after { bottom: -1.5rem; }
+.arrow {
+  grid-area: price;
+  justify-self: end;
+  align-self: end;
+  margin: 0 .55rem .55rem 0;
+  color: var(--lime);
+  transition: transform 170ms var(--ease-out-board);
+}
+/* The save heart sits in the stub's top corner, outside the row link. */
+.save {
+  position: absolute;
+  z-index: 1;
+  top: .4rem;
+  right: .4rem;
+}
+.row:focus-visible, li:target .row { border-color: var(--lime); }
+@media (hover:hover) {
+  .row:hover { border-color: #84878b; background: #17181b; }
+  .row:hover .arrow { transform: translateX(3px); }
+}
+@media (max-width: 65rem) {
+  .row {
+    --stub: 11rem;
+    grid-template-columns: 5rem 7rem minmax(0,1fr) var(--stub);
+    grid-template-areas: "art date event price" "art date section price";
+    row-gap: .25rem;
+  }
+  .event { align-self: end; }
+  .section { align-self: start; font-size: .875rem; }
+  .price { font-size: 1.1rem; }
+}
+@media (max-width: 46rem) {
+  .row {
+    grid-template-columns: clamp(4.25rem,19vw,6rem) minmax(0,1fr);
+    grid-template-areas: "art date" "art event" "art section" "price price";
+    padding: 1rem;
+    gap: .35rem .875rem;
+  }
+  .print { align-self: start; }
+  .when { display: flex; align-items: center; flex-wrap: wrap; gap: .2rem .6rem; padding-right: 2.75rem; }
+  .when > span:nth-child(2) { font-size: 1rem; }
+  .price {
+    margin-top: .65rem;
+    padding: .875rem 2rem 0 0;
+    border: 0;
+    border-top: 1px dashed #68696b;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .price::before, .price::after { top: calc(-.5625rem - .5px); bottom: auto; }
+  .price::before { left: -1.625rem; }
+  .price::after { right: -1.625rem; left: auto; }
+  .arrow { margin: 0 0 .125rem; }
+}

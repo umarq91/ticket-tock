@@ -1,0 +1,57 @@
+{
+  "NotificationsUi": {
+    "title": "Notificaciones",
+    "metadataDescription": "Lo que tienes pendiente y las novedades de tus entradas, ventas y cuenta.",
+    "eyebrow": "Tu actividad",
+    "description": "Los pendientes se quedan aquí hasta que los completes. Abrirlos o leerlos no los quita.",
+    "tabsLabel": "Qué notificaciones mostrar",
+    "tabs": {
+      "all": "Todas",
+      "todo": "Pendientes",
+      "unread": "Sin leer"
+    },
+    "toDo": "Pendiente",
+    "recent": "Recientes",
+    "done": "Listo",
+    "now": "Ahora",
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "unreadPrefix": "Sin leer:",
+    "todoCount": "{count, plural, one {# pendiente} other {# pendientes}}",
+    "unreadCount": "{count, plural, one {# sin leer} other {# sin leer}}",
+    "newCount": "{count, plural, one {# notificación nueva} other {# notificaciones nuevas}}",
+    "moreTodo": "{count, plural, one {+# pendiente más} other {+# pendientes más}}",
+    "due": {
+      "overdue": "Plazo vencido",
+      "minutes": "{count, plural, one {Vence en # min} other {Vence en # min}}",
+      "hours": "{count, plural, one {Vence en # h} other {Vence en # h}}",
+      "days": "{count, plural, one {Vence en # día} other {Vence en # días}}"
+    },
+    "markAllRead": "Marcar todo como leído",
+    "allRead": "Todo quedó marcado como leído.",
+    "seeAll": "Ver todas las notificaciones",
+    "view": "Ver",
+    "dismiss": "Cerrar",
+    "loading": "Cargando notificaciones",
+    "loadError": "No pudimos cargar tus notificaciones.",
+    "tryAgain": "Intentar de nuevo",
+    "loadMore": "Cargar más",
+    "loadingMore": "Cargando…",
+    "loadMoreError": "No pudimos cargar más. Intenta de nuevo.",
+    "empty": {
+      "all": {
+        "title": "Aún no tienes notificaciones",
+        "body": "Aquí verás las novedades de tus compras, ventas y cuenta."
+      },
+      "todo": {
+        "title": "No tienes pendientes",
+        "body": "Si una compra, venta o revisión necesita algo de ti, aparecerá aquí."
+      },
+      "unread": {
+        "title": "Ya leíste todo",
+        "body": "Las notificaciones nuevas aparecerán aquí."
+      }
+    },
+    "push": "¿Quieres enterarte aunque el sitio esté cerrado? <link>Administra las notificaciones push en este dispositivo</link>"
+  }
+}

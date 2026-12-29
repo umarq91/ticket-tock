@@ -1,0 +1,133 @@
+{
+  "UiSelling": {
+    "steps": {
+      "label": "Pasos de la publicación",
+      "complete": "completo",
+      "incomplete": "aún incompleto",
+      "ticket": "Entrada y precio",
+      "detailsHint": "Cópialo tal como aparece en tu entrada de Ticketmaster."
+    },
+    "form": {
+      "dateHint": "La hora de inicio de tu entrada, al menos una hora después de ahora.",
+      "paidHint": "Tu precio de venta no puede ser mayor que este.",
+      "minPrice": "Precio mínimo: {min}.",
+      "youAsk": "Tu precio",
+      "buyerPays": "Los compradores pagan {total}: tu precio más una comisión del 11% para el comprador, que no se descuenta de tu pago.",
+      "checksTitle": "Antes de enviar, confirma que:",
+      "preparing": "Preparando imágenes…",
+      "submitted": "Enviada",
+      "notSubmitted": "No se envió",
+      "coverRule": "Antes de subirlas, tapa los códigos QR y de barras (cualquiera que los tenga podría usar la entrada), los números de tarjeta y los datos personales que no hagan falta.",
+      "keepRule": "Deja legibles el nombre del evento, la fecha, el sector o asiento y el precio.",
+      "privateRule": "Solo el equipo de revisión ve estas imágenes."
+    },
+    "listings": {
+      "all": "Todas",
+      "showMore": "Ver {count} publicaciones más",
+      "pendingHint": "Nuestro equipo está revisando tu evidencia. Los compradores todavía no la ven.",
+      "keepHolding": "Sigue presionando para retirarla…",
+      "holdToWithdraw": "Mantén presionado para retirar",
+      "seeSale": "Ver la venta"
+    },
+    "gate": {
+      "signinTitle": "¿Tienes una entrada que no puedes usar?",
+      "signinBody": "Inicia sesión para publicarla a tu precio, hasta lo que pagaste.",
+      "verifyTitle": "Primero verifica tu correo"
+    },
+    "payout": {
+      "notStarted": "Sin empezar",
+      "inProgress": "En curso",
+      "step": "Paso 1 de 2",
+      "startTitle": "Primero configura tus pagos",
+      "continueTitle": "Termina de configurar tus pagos",
+      "body": "Agrega tu identificación y tus datos bancarios en Stripe para recibir el pago de tu entrada. Nosotros nunca los vemos.",
+      "startAction": "Configurar con Stripe",
+      "continueAction": "Continuar con Stripe",
+      "opening": "Abriendo Stripe…",
+      "secure": "Abre la página segura de Stripe",
+      "nextTitle": "Paso 2: Publica tu entrada",
+      "nextHint": "Se habilita cuando tus pagos estén listos."
+    },
+    "how": {
+      "title": "Cómo funciona la venta",
+      "reviewTitle": "La revisamos",
+      "reviewBody": "Nuestro equipo revisa tu evidencia antes de publicar nada. Mientras tanto aparece como Pendiente de revisión.",
+      "saleTitle": "Sale a la venta",
+      "saleBody": "Una vez aprobada, aparece en el Mercado a tu precio. La venta cierra 1 hora antes de que empiece el evento.",
+      "transferTitle": "La transfieres",
+      "transferBody": "Cuando se venda, envíala al correo del comprador en Ticketmaster dentro de las 24 horas posteriores al pago y a más tardar 30 minutos antes del inicio.",
+      "payoutTitle": "Recibes tu pago",
+      "payoutBody": "Stripe te paga 72 horas después de que termine el evento, siempre que no se reporte ningún problema."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes de vendedores",
+      "priceQ": "¿Puedo vender más caro de lo que pagué?",
+      "priceA": "No. Tu precio de venta no puede superar lo que pagaste originalmente. También hay un precio mínimo, que se muestra debajo del campo de precio.",
+      "withdrawQ": "¿Puedo quitar mi publicación?",
+      "withdrawA": "Sí. Mientras esté pendiente de revisión o a la venta, puedes retirarla desde Mis publicaciones. Una vez que un comprador paga, ya no se puede retirar.",
+      "lateQ": "¿Qué pasa si no envío la transferencia a tiempo?",
+      "lateA": "Si la transferencia no se envía antes del plazo, se le reembolsa al comprador y no recibirás pago por esa venta.",
+      "excludedQ": "¿Qué entradas no se pueden vender?",
+      "excludedA": "Las entradas de fútbol y las nominativas que no se pueden transferir. La entrada debe permitir la transferencia oficial de Ticketmaster.",
+      "feesQ": "¿Qué comisiones pago?",
+      "feesA": "Se descuenta una comisión del 5% de tu precio y nada más. Los compradores pagan aparte una comisión del 11% al finalizar la compra, que no cambia tu pago."
+    },
+    "orders": {
+      "youPaid": "Pagaste",
+      "youReceive": "Recibes",
+      "details": "Detalles de la operación",
+      "timeline": "Avance de la operación",
+      "ticketPrice": "Precio de la entrada",
+      "buyerFee": "Comisión del comprador",
+      "sellerFee": "Comisión del vendedor",
+      "reference": "Operación",
+      "results": "{count, plural, one {# operación coincide} other {# operaciones coinciden}}",
+      "emptyTitle": "Todavía no hay nada aquí",
+      "emptyHint": "Las entradas que compres o vendas aparecen aquí, con el siguiente paso de cada una.",
+      "browse": "Ver entradas",
+      "sell": "Vender una entrada",
+      "intro": "Tu dinero queda retenido hasta después del evento. Si algo sale mal, abre la operación y repórtalo.",
+      "todo": "Te toca a ti",
+      "sendBy": "Envíala antes del {deadline}, hora del recinto",
+      "sendLate": "Si no la envías a tiempo, reembolsamos al comprador y no recibirás el pago.",
+      "sendTo": "En {platform}, transfiere la entrada a este correo:",
+      "replyBy": "Responde antes del {deadline}, hora del recinto",
+      "replyLate": "Si no respondes, reembolsaremos al comprador automáticamente.",
+      "waitingSeller": "El vendedor debe enviarla antes del {deadline}, hora del recinto.",
+      "waitingHint": "Llega a tu correo de Ticket-Tock en {platform}. Cuando la recibas, acéptala ahí y luego confirma aquí.",
+      "openClaims": "{count, plural, one {# reclamo abierto} other {# reclamos abiertos}}"
+    },
+    "timeline": {
+      "paid": "Pagada",
+      "transferSent": "Transferencia enviada",
+      "received": "Recibiste la entrada",
+      "buyerReceived": "El comprador recibió la entrada",
+      "qrReady": "Código QR listo",
+      "claim": "Problema reportado",
+      "refunded": "Reembolsada",
+      "payout": "Pago al vendedor",
+      "complete": "Termina el periodo de protección",
+      "done": "listo",
+      "current": "en curso",
+      "upcoming": "pendiente",
+      "expected": "Previsto:",
+      "dueBy": "Antes de:"
+    },
+    "actions": {
+      "sending": "Enviando…",
+      "holdHint": "Mantén presionado para confirmar.",
+      "addProofFirst": "Primero agrega una captura de la transferencia.",
+      "markSentHint": "Mantén presionado, solo después de completar la transferencia.",
+      "cancelReport": "Cancelar reporte",
+      "reportHint": "Tu dinero sigue retenido mientras lo revisamos. Mantén presionado el botón para enviar el reporte."
+    },
+    "resaleResult": {
+      "help": "Contactar a soporte",
+      "doorTip": "Muestra el nuevo código QR en la entrada del recinto. El código anterior del vendedor ya no funciona."
+    },
+    "resaleControls": {
+      "holdToCancel": "Mantén presionado para cancelar",
+      "optional": "Opcional"
+    }
+  }
+}

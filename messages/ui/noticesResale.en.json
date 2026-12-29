@@ -1,0 +1,174 @@
+{
+  "NoticesResale": {
+    "buyerPaid": {
+      "title": "You bought a ticket for {event}",
+      "body": "{hasDeadlineAt, select, yes {The seller has until {deadlineAt} to transfer it to you. We'll tell you when it's on its way.} other {The seller will transfer it to you. We'll tell you when it's on its way.}}"
+    },
+    "buyerQrReady": {
+      "title": "Your ticket for {event} is ready",
+      "body": "Open your purchase to see the QR code for the entrance.",
+      "cta": "View ticket"
+    },
+    "buyerTransferSent": {
+      "title": "Your ticket for {event} was sent",
+      "body": "Accept it in your ticket app, then confirm here that you have it or report a problem.",
+      "cta": "Check ticket"
+    },
+    "buyerTransferApproved": {
+      "title": "Check your ticket for {event}",
+      "body": "We reviewed the seller's transfer proof. Confirm you have the ticket, or report a problem by {deadlineAt}.",
+      "cta": "Confirm or report"
+    },
+    "buyerConfirmReminder": {
+      "title": "Do you have your ticket for {event}?",
+      "body": "Confirm you received it, or report a problem by {deadlineAt}. After that, the seller can be paid.",
+      "cta": "Confirm or report"
+    },
+    "buyerOnHold": {
+      "title": "We're checking your order for {event}",
+      "body": "The seller's payment is on hold while our team looks at the transfer. You can still tell us if something is wrong."
+    },
+    "buyerClaimInReview": {
+      "title": "We're reviewing your report about {event}",
+      "body": "Our team has what it needs to decide. The seller's payment stays on hold until then."
+    },
+    "buyerClaimDeclined": {
+      "title": "Your report about {event} was not accepted",
+      "body": "We decided for the seller. Open your order to see why."
+    },
+    "buyerRefundStarted": {
+      "title": "Your refund for {event} is on its way",
+      "body": "We're returning {amount} to the card you paid with."
+    },
+    "buyerRefunded": {
+      "title": "You were refunded for {event}",
+      "body": "{amount} went back to the card you paid with. Your bank may take a few days to show it."
+    },
+    "sellerListingApproved": {
+      "title": "Your ticket for {event} is on sale",
+      "body": "It passed review and buyers can see it now."
+    },
+    "sellerListingRejected": {
+      "title": "Your ticket for {event} was not approved",
+      "body": "{hasNote, select, yes {Reviewer's note: “{note}”.} other {Open your listings to see why.}} You can list it again once it's fixed."
+    },
+    "sellerListingRemoved": {
+      "title": "Your listing for {event} was taken down",
+      "body": "{hasNote, select, yes {Reason: “{note}”.} other {Open your listings to see why.}}"
+    },
+    "sellerSold": {
+      "title": "You sold your ticket for {event}",
+      "body": "Transfer it to the buyer and upload the proof by {deadlineAt}. You'll receive {amount}.",
+      "cta": "Transfer ticket"
+    },
+    "sellerSoldQr": {
+      "title": "You sold your ticket for {event}",
+      "body": "The buyer has the QR code. You'll receive {amount} after the event."
+    },
+    "sellerTransferReminder": {
+      "title": "Transfer your ticket for {event} now",
+      "body": "If the proof isn't uploaded by {deadlineAt}, the buyer is refunded and you won't be paid.",
+      "cta": "Transfer ticket"
+    },
+    "sellerProofRejected": {
+      "title": "Upload new transfer proof for {event}",
+      "body": "We couldn't accept the last one.{hasNote, select, yes { Reviewer's note: “{note}”.} other {}}",
+      "cta": "Upload proof"
+    },
+    "sellerProofSentOnly": {
+      "title": "Finish the transfer for {event}",
+      "body": "Your proof shows an invitation, not a completed transfer. Upload it again once the buyer accepts.{hasNote, select, yes { Reviewer's note: “{note}”.} other {}}",
+      "cta": "Upload proof"
+    },
+    "sellerProofApproved": {
+      "title": "Your transfer for {event} was approved",
+      "body": "If the buyer reports no problem, your payment is released after {payoutAt}."
+    },
+    "sellerBuyerConfirmed": {
+      "title": "The buyer has your ticket for {event}",
+      "body": "They confirmed they received it. Your payment is released after {payoutAt}."
+    },
+    "sellerClaimReply": {
+      "title": "The buyer reported a problem with {event}",
+      "body": "Reply by {deadlineAt}. Without a reply, the buyer is refunded.",
+      "cta": "Reply"
+    },
+    "sellerOnHold": {
+      "title": "Your payment for {event} is on hold",
+      "body": "Our team is checking the transfer. You don't need to do anything right now."
+    },
+    "sellerClaimWon": {
+      "title": "We decided for you on {event}",
+      "body": "The buyer's report was not accepted, so your sale stands."
+    },
+    "sellerClaimLost": {
+      "title": "We decided for the buyer on {event}",
+      "body": "The buyer is being refunded and this sale won't be paid. Open the order to see why."
+    },
+    "sellerSaleCancelled": {
+      "title": "Your sale for {event} was cancelled",
+      "body": "The buyer is being refunded, so this sale won't be paid."
+    },
+    "sellerDispute": {
+      "title": "Your payment for {event} is on hold",
+      "body": "The buyer's bank opened a dispute. We're handling it and will release or cancel your payment once it's settled."
+    },
+    "sellerPaidOut": {
+      "title": "You were paid for {event}",
+      "body": "{amount} is on its way to your bank account."
+    },
+    "sellerPayoutBlocked": {
+      "title": "Finish your payout setup to get paid",
+      "body": "{amount} for {event} is waiting. Stripe needs more details from you first.",
+      "cta": "Finish setup"
+    },
+    "adminListingReview": {
+      "title": "Review a listing for {event}",
+      "body": "Check the ticket and proof of purchase. The event starts {startsAt}.",
+      "cta": "Review listing"
+    },
+    "adminProofReview": {
+      "title": "Check transfer proof for {event}",
+      "body": "The seller uploaded it and the buyer is waiting for your decision.",
+      "cta": "Review proof"
+    },
+    "adminClaimReview": {
+      "title": "Decide a claim about {event}",
+      "body": "The money is on hold until you decide for the buyer or the seller.",
+      "cta": "Review claim"
+    },
+    "adminRefundFailed": {
+      "title": "A refund for {event} failed",
+      "body": "Stripe could not return {amount} to the buyer. Fix it in Stripe.",
+      "cta": "View order"
+    },
+    "adminDispute": {
+      "title": "Answer a card dispute for {event}",
+      "body": "The buyer's bank disputes {amount}. Send the evidence in Stripe before its deadline.",
+      "cta": "View order"
+    },
+    "adminPayoutFailed": {
+      "title": "A seller payout for {event} failed",
+      "body": "Stripe refused {amount} ({reason}). It is retried every hour.",
+      "cta": "View order"
+    },
+    "adminNoticeFailed": {
+      "title": "A buyer didn't get their email about {event}",
+      "body": "The seller's payout waits because the approval email was not delivered. Contact the buyer.",
+      "cta": "View order"
+    },
+    "staffTicketWaiting": {
+      "title": "Support ticket {number} needs a reply",
+      "body": "{subject}",
+      "cta": "Reply"
+    },
+    "supportReplied": {
+      "title": "Support replied to {number}",
+      "body": "{subject}"
+    },
+    "supportResolved": {
+      "title": "Support ticket {number} is resolved",
+      "body": "{subject}"
+    }
+  }
+}

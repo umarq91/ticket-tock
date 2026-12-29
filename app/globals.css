@@ -1,0 +1,309 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #08090b;
+  --surface: #141517;
+  --foreground: #fff;
+  --muted: #b9bbbf;
+  --line: #333438;
+  --lime: #c7ff1a;
+  --warning: #ffbf61;
+  --danger: #ff9292;
+  --ease-out-board: cubic-bezier(.2,.75,.2,1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-lime: var(--lime);
+  --color-muted: var(--muted);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --font-sans: var(--font-inter), Arial, sans-serif;
+  --font-mono: var(--font-numbers), monospace;
+}
+
+@layer base {
+  html, body {
+    min-height: 100%;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-inter), Arial, sans-serif;
+  }
+  ::selection { color: black; background: var(--lime); }
+  button:enabled, summary, select:enabled { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+  :disabled { cursor: not-allowed; }
+  input, select, textarea { accent-color: var(--lime); }
+  dialog:modal { overscroll-behavior: contain; }
+  html:has(dialog:modal) { overflow: hidden; }
+  table { font-variant-numeric: tabular-nums; }
+}
+
+.tt-date { position: relative; }
+.tt-date[aria-current="date"] { color: white; font-weight: 750; }
+.tt-date::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: var(--lime);
+  transform: scaleX(0);
+  transition: transform 180ms var(--ease-out-board);
+}
+.tt-date[aria-current="date"]::after { transform: scaleX(1); }
+@media (hover: hover) {
+  .tt-date:not([aria-current]):hover::after { transform: scaleX(.4); }
+}
+
+.tt-display {
+  font-family: var(--font-anton), Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: .005em;
+  overflow-wrap: anywhere;
+}
+
+.tt-mono {
+  font-family: var(--font-numbers), monospace;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.035em;
+}
+
+@layer components {
+  .tt-stage { background: var(--background); }
+  .tt-primary, .tt-secondary {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: .9375rem;
+    font-weight: 750;
+    line-height: 1.3;
+    text-align: center;
+    transition: transform 140ms var(--ease-out-board), opacity 140ms ease;
+  }
+  .tt-primary { color: #08090b; background: var(--lime); }
+  .tt-secondary { color: white; border: 1px solid #636468; }
+  .tt-primary:hover:not(:disabled) { background: #d6ff55; }
+  .tt-secondary:hover:not(:disabled) { background: #222326; border-color: var(--muted); }
+  :is(.tt-primary, .tt-secondary):active:not(:disabled) { transform: translateY(1px); }
+  :is(.tt-primary, .tt-secondary, .tt-field):disabled { opacity: .55; }
+  .tt-field {
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 10px 14px;
+    border: 1px solid #636468;
+    border-radius: 6px;
+    background: var(--surface);
+    color: white;
+    font-size: 1rem;
+  }
+  .tt-field::placeholder { color: #a7a9ad; }
+  .tt-field:focus { border-color: var(--lime); outline: 1px solid var(--lime); outline-offset: 0; }
+  .tt-field[aria-invalid="true"] { border-color: var(--danger); }
+}
+
+/* Every dropdown: our own arrow, with room on the right. Outside the layers,
+   so padding and background utilities on a select don't undo it. */
+select:not([multiple], [size]) {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d0d1d4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-position: right .875rem center;
+  background-repeat: no-repeat;
+  background-size: 1rem;
+  text-overflow: ellipsis;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* TicketTock ticking clock (components/home/TickingClock.tsx) */
+.tt-clock-hand {
+  transform-origin: 24px 24px;
+  transform-box: view-box;
+  animation: tt-clock-tick 60s steps(60) infinite;
+}
+
+.tt-clock {
+  filter: drop-shadow(0 0 14px rgba(199, 255, 26, 0.25));
+}
+
+@keyframes tt-clock-tick {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-clock-hand {
+    animation: none;
+  }
+}
+
+/* TicketTock pulsing logo clock (components/home/PulsingLogo.tsx) */
+.tt-logo-beat {
+  transform-origin: 50% 50%;
+  animation: tt-logo-beat 1s ease-in-out infinite;
+}
+
+.tt-logo-ripple {
+  animation: tt-logo-ripple 1s ease-out infinite;
+}
+
+.tt-logo-needle {
+  transform-origin: 660px 618px;
+  transform-box: view-box;
+  animation: tt-logo-tock 2s cubic-bezier(0.8, 0, 0.2, 1) infinite;
+}
+
+.tt-logo-seg-0 { animation: tt-logo-seg-0 10s linear infinite; }
+.tt-logo-seg-1 { animation: tt-logo-seg-1 10s linear infinite; }
+.tt-logo-seg-2 { animation: tt-logo-seg-2 10s linear infinite; }
+.tt-logo-seg-3 { animation: tt-logo-seg-3 10s linear infinite; }
+.tt-logo-seg-4 { animation: tt-logo-seg-4 10s linear infinite; }
+.tt-logo-seg-5 { animation: tt-logo-seg-5 10s linear infinite; }
+.tt-logo-seg-6 { animation: tt-logo-seg-6 10s linear infinite; }
+.tt-logo-seg-7 { animation: tt-logo-seg-7 10s linear infinite; }
+.tt-logo-seg-8 { animation: tt-logo-seg-8 10s linear infinite; }
+
+/* "Tock" in the home wordmark rocks in time with the needle. */
+.tt-tock-rock {
+  display: inline-block;
+  transform-origin: 50% 85%;
+  animation: tt-logo-tock-text 2s cubic-bezier(0.8, 0, 0.2, 1) infinite;
+}
+
+@keyframes tt-logo-beat {
+  0%, 30%, 100% { transform: scale(1); }
+  10% { transform: scale(1.05); }
+}
+
+@keyframes tt-logo-ripple {
+  0% { transform: scale(1); opacity: 0.6; }
+  80%, 100% { transform: scale(1.32); opacity: 0; }
+}
+
+@keyframes tt-logo-tock {
+  0%, 44% { transform: rotate(-8deg); }
+  50%, 94% { transform: rotate(8deg); }
+  100% { transform: rotate(-8deg); }
+}
+
+@keyframes tt-logo-tock-text {
+  0%, 44% { transform: rotate(-5deg); }
+  50%, 94% { transform: rotate(5deg); }
+  100% { transform: rotate(-5deg); }
+}
+
+@keyframes tt-logo-seg-0 { 0%, 10% { opacity: 1; } 11.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-1 { 0%, 20% { opacity: 1; } 21.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-2 { 0%, 30% { opacity: 1; } 31.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-3 { 0%, 40% { opacity: 1; } 41.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-4 { 0%, 50% { opacity: 1; } 51.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-5 { 0%, 60% { opacity: 1; } 61.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-6 { 0%, 70% { opacity: 1; } 71.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-7 { 0%, 80% { opacity: 1; } 81.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+@keyframes tt-logo-seg-8 { 0%, 90% { opacity: 1; } 91.5%, 94% { opacity: 0.16; } 100% { opacity: 1; } }
+
+/* Reduce Motion: the clock still ticks for everyone. The dial segments keep
+   draining (a fade, not movement) and the needle jumps once a second with no
+   swing. Only the pulse, the ripple and the rocking "Tock" stop. */
+@media (prefers-reduced-motion: reduce) {
+  .tt-logo-beat,
+  .tt-logo-ripple,
+  .tt-tock-rock {
+    animation: none;
+  }
+
+  .tt-logo-ripple {
+    opacity: 0;
+  }
+
+  .tt-logo-needle {
+    animation-timing-function: step-end;
+  }
+}
+
+/* Sign-in / sign-up phone preview: a slow float and a breathing glow. */
+.tt-phones-float {
+  animation: tt-phones-float 6s ease-in-out infinite;
+}
+
+.tt-phones-glow {
+  animation: tt-phones-glow 4s ease-in-out infinite;
+}
+
+@keyframes tt-phones-float {
+  0%, 100% { translate: 0 0; rotate: -1.5deg; }
+  50% { translate: 0 -16px; rotate: 1.5deg; }
+}
+
+@keyframes tt-phones-glow {
+  0%, 100% { opacity: 0.6; scale: 0.94; }
+  50% { opacity: 1; scale: 1.06; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-phones-float,
+  .tt-phones-glow {
+    animation: none;
+  }
+}
+
+/* TockMission: the amber ticket's slow glow (3 s), steady with Reduce Motion. */
+@keyframes tt-tm-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px rgba(255, 181, 71, 0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 9px rgba(255, 181, 71, 0.95));
+  }
+}
+
+.tt-tm-glow {
+  animation: tt-tm-glow 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-tm-glow {
+    animation: none;
+    filter: drop-shadow(0 0 5px rgba(255, 181, 71, 0.7));
+  }
+}
+
+/* Tock "speaks" as his TockMission pill slides out. */
+@keyframes tock-speak {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.14); }
+  55% { transform: scale(0.96); }
+  80% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-\[tock-speak_600ms_ease-out_1\] { animation: none; }
+}
+
+/* Four decorative concert prints share a single request. */
+.tt-event-print {
+  display: block;
+  flex-shrink: 0;
+  background: var(--surface) url('/backgrounds/event-prints.webp') no-repeat;
+  background-size: 202% 202%;
+}

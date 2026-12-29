@@ -1,0 +1,127 @@
+{
+  "UiAccount": {
+    "nav": {
+      "label": "Seções da conta",
+      "profile": "Perfil",
+      "security": "Segurança",
+      "notifications": "Notificações",
+      "privacy": "Dados e privacidade"
+    },
+    "profile": {
+      "verifyTitle": "Confirme seu e-mail",
+      "emailHint": "O e-mail de login não pode ser alterado aqui.",
+      "unsaved": "Alterações não salvas",
+      "verifyBody": "Você precisa de um e-mail confirmado para comprar ou vender ingressos. Vamos enviar um link para {email}. Ele vale por 24 horas.",
+      "verifySent": "E-mail enviado"
+    },
+    "security": {
+      "title": "Segurança",
+      "description": "Sua senha e os dispositivos em que você está conectado.",
+      "passwordNote": "Ao trocá-la, você sai da conta em todos os dispositivos, inclusive neste.",
+      "signOutTitle": "Sair de todos os dispositivos",
+      "signOutDescription": "Encerra todas as sessões na web e no app, inclusive esta. Você vai precisar entrar de novo em cada dispositivo.",
+      "signOutHold": "Segure para sair de todos os dispositivos",
+      "signOutHolding": "Continue segurando para sair…",
+      "signingOut": "Saindo…",
+      "signOutFailed": "Não conseguimos encerrar suas sessões."
+    },
+    "auth": {
+      "passwordsMatch": "As senhas coincidem",
+      "passwordsDiffer": "As senhas ainda não coincidem",
+      "nextTitle": "Próximos passos",
+      "forgotStep1": "Digite o e-mail que você usa para entrar.",
+      "forgotStep2": "Se existir uma conta com esse e-mail, enviamos um link para redefinir a senha. O link vale por 30 minutos.",
+      "forgotStep3": "Abra o link e escolha uma nova senha. Depois disso, você sai da conta nos outros dispositivos.",
+      "resetTipsTitle": "Bom saber",
+      "resetTip1": "Os links de redefinição valem por 30 minutos. Se o seu expirou, peça outro.",
+      "resetTip2": "Depois da redefinição, todos os dispositivos conectados à sua conta são desconectados.",
+      "resetTip3": "Use uma senha que você não usa em nenhum outro site.",
+      "verifyWhyTitle": "Sobre a confirmação de e-mail",
+      "verifyWhy1": "A confirmação mostra que este e-mail é seu.",
+      "verifyWhy2": "Os links de confirmação valem por 24 horas.",
+      "verifyWhy3": "Se o seu link expirou, envie um novo nas configurações da conta."
+    },
+    "privacy": {
+      "title": "Dados e privacidade",
+      "description": "Baixe uma cópia dos seus dados ou encerre sua conta.",
+      "includedTitle": "O que vem nela",
+      "included1": "Um arquivo ZIP com um README e os dados da sua conta (account.json).",
+      "included2": "Um arquivo JSON para cada tipo de registro ligado à sua conta.",
+      "included3": "Segredos de segurança ficam de fora: hashes de senha e de tokens de login, credenciais de notificação e segredos dos QR codes dos ingressos."
+    },
+    "deletion": {
+      "whatTitle": "O que a exclusão remove",
+      "what1": "Seu perfil, seus dados de login e qualquer link pendente de login, confirmação ou redefinição.",
+      "what2": "As inscrições de notificação em todos os seus dispositivos e suas conversas com o suporte.",
+      "what3": "Registros de compras e vendas podem ser mantidos quando exigido por contabilidade, reembolsos, disputas ou obrigações legais.",
+      "holding": "Continue segurando para excluir…",
+      "holdToDelete": "Segure para excluir definitivamente"
+    },
+    "notifications": {
+      "description": "Notificações push para este navegador ou para o app instalado.",
+      "switchLabel": "Notificações push neste dispositivo",
+      "perDevice": "Esta configuração vale só para o dispositivo que você está usando agora. Ative separadamente em cada celular ou computador.",
+      "status": {
+        "loading": "Verificando",
+        "unsupported": "Não compatível",
+        "ios_install_required": "Instalação necessária",
+        "denied": "Bloqueadas",
+        "disabled": "Desativadas",
+        "enabled": "Ativadas",
+        "error": "Não foi possível atualizar"
+      }
+    },
+    "support": {
+      "filterLabel": "Filtrar chamados",
+      "tabActive": "Ativos",
+      "tabClosed": "Fechados",
+      "tabAll": "Todos",
+      "noActiveTitle": "Nenhum chamado aberto agora",
+      "noActiveDescription": "Precisa de ajuda? Escreva para nós e acompanhe a resposta aqui.",
+      "noClosedTitle": "Nenhum chamado fechado",
+      "noClosedDescription": "Os chamados vêm para cá quando são resolvidos ou fechados.",
+      "statActive": "Ativos",
+      "statWaiting": "Aguardando você",
+      "statUnread": "Respostas novas",
+      "faqEyebrow": "Ajuda",
+      "faqTitle": "Perguntas frequentes",
+      "faqStatusesQ": "O que significa cada status do chamado?",
+      "faqStatusesA1": "Aguardando o suporte: recebemos sua última mensagem e agora é a nossa vez de responder.",
+      "faqStatusesA2": "Aguardando você: a equipe de suporte respondeu e pode precisar de mais informações.",
+      "faqStatusesA3": "Resolvido: achamos que está tudo certo. Se não estiver, responda e o chamado é reaberto. Chamados fechados não aceitam novas respostas, então abra um novo.",
+      "faqReplyQ": "Onde vou ver a resposta?",
+      "faqReplyA": "As respostas aparecem na conversa do chamado, e ele fica marcado como \"Nova resposta\" na sua lista.",
+      "faqHowQ": "Como funciona a revenda na Ticket-Tock?",
+      "faqSafeQ": "Posso pagar direto ao vendedor?",
+      "faqProblemQ": "E se o meu ingresso não chegar?",
+      "faqPayoutQ": "Quando os vendedores recebem?",
+      "messageTooShort": "{count, plural, one {Falta # caractere} other {Faltam # caracteres}}",
+      "messageCount": "{count, number} / {max, number}",
+      "tipsTitle": "Para uma resposta mais rápida",
+      "tip1": "Escolha o assunto que mais combina com o seu caso.",
+      "tip2": "Se for sobre uma compra ou venda, inclua o número do pedido, o nome do evento e a data.",
+      "tip3": "Conte o que você esperava que acontecesse e o que aconteceu.",
+      "tipNever": "Nunca compartilhe sua senha nem os dados completos do cartão em um chamado.",
+      "messageTotal": "{count, plural, one {# mensagem} other {# mensagens}}",
+      "showEarlier": "{count, plural, one {Ver # mensagem anterior} other {Ver # mensagens anteriores}}",
+      "hideEarlier": "Ocultar mensagens anteriores",
+      "statusHint": {
+        "open": "Seu chamado está na fila. Alguém da equipe de suporte vai responder aqui.",
+        "in_progress": "A equipe de suporte está cuidando disso.",
+        "waiting_on_customer": "A equipe de suporte respondeu e está aguardando você. Responda abaixo para seguir em frente.",
+        "waiting_on_support": "Recebemos sua última mensagem. A próxima resposta vai aparecer aqui.",
+        "resolved": "Marcado como resolvido. Se não estiver, responda abaixo e o chamado é reaberto.",
+        "closed": "Este chamado está fechado. Abra um novo se ainda precisar de ajuda."
+      },
+      "closedCount": "Fechados ({count})",
+      "messageHint": "É sobre uma compra ou venda? Inclua o número do pedido, o nome do evento e a data."
+    },
+    "tockmission": {
+      "towardMinimum": "Progresso até o saque mínimo",
+      "pendingQ": "Quando meus ganhos pendentes ficam disponíveis?"
+    },
+    "team": {
+      "eyebrow": "Convite para a equipe"
+    }
+  }
+}

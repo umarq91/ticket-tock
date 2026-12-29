@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "3QF9GM2H8D.com.tickettock.app",
+        "paths": [
+          "/verify-email*",
+          "/reset-password*",
+          "/checkout/success*",
+          "/events/*"
+        ]
+      }
+    ]
+  }
+}

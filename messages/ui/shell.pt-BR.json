@@ -1,0 +1,65 @@
+{
+  "UiShell": {
+    "nav": {
+      "browse": "Explorar",
+      "yourAccount": "Sua conta",
+      "menuTitle": "Menu"
+    },
+    "footer": {
+      "tagline": "Revenda para fãs que mudaram de planos. Uma pessoa revisa cada anúncio antes de ele entrar no ar, os ingressos passam pela transferência oficial e o vendedor só recebe depois do período de proteção do comprador.",
+      "columns": {
+        "buy": "Comprar",
+        "sell": "Vender",
+        "help": "Ajuda",
+        "legal": "Jurídico"
+      },
+      "links": {
+        "allTickets": "Todos os ingressos",
+        "support": "Falar com o suporte",
+        "account": "Minha conta"
+      },
+      "language": "Idioma",
+      "contact": "Fale com a gente",
+      "backToTop": "Voltar ao topo"
+    },
+    "error": {
+      "tips": {
+        "purchase": "Se isso aconteceu durante um pagamento, confira suas compras antes de tentar de novo."
+      },
+      "viewPurchases": "Ver minhas compras",
+      "contactSupport": "Falar com o suporte"
+    },
+    "unauthorised": {
+      "reasonsTitle": "Por que isso pode acontecer",
+      "reasons": {
+        "signedOut": "Você não entrou na sua conta ou a sua sessão expirou.",
+        "role": "Esta página é só para contas com uma função específica, como suporte ou administração.",
+        "otherAccount": "Você entrou com uma conta diferente da que precisa."
+      },
+      "contactSupport": "Falar com o suporte"
+    },
+    "authError": {
+      "eyebrow": "Login",
+      "code": "Código: {code}",
+      "nextTitle": "O que fazer agora",
+      "hints": {
+        "configuration": "O problema é do nosso lado. Aguarde alguns minutos e tente de novo.",
+        "accessDenied": "Se você acha que é um engano, fale com o suporte.",
+        "verification": "Os links de verificação expiram e só funcionam uma vez. Entre na sua conta e peça um novo link.",
+        "invalidCredentials": "Confira se não há erro de digitação ou redefina sua senha se tiver esquecido.",
+        "accountNotLinked": "Entre com o mesmo método que você usou para criar a conta.",
+        "sessionRequired": "Entre na sua conta para continuar.",
+        "default": "Tente de novo. Se continuar acontecendo, fale com o suporte."
+      },
+      "forgotPassword": "Redefinir minha senha"
+    },
+    "legal": {
+      "onThisPage": "Nesta página",
+      "jumpTo": "Ir para uma seção",
+      "sections": "{count, plural, one {# seção} other {# seções}}",
+      "readingTime": "Leitura de cerca de {minutes} min",
+      "backToTop": "Voltar ao topo",
+      "otherDocuments": "Outros documentos jurídicos"
+    }
+  }
+}

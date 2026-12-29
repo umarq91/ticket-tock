@@ -1,0 +1,127 @@
+{
+  "UiAccount": {
+    "nav": {
+      "label": "Secciones de la cuenta",
+      "profile": "Perfil",
+      "security": "Seguridad",
+      "notifications": "Notificaciones",
+      "privacy": "Datos y privacidad"
+    },
+    "profile": {
+      "verifyTitle": "Verifica tu correo electrónico",
+      "emailHint": "El correo con el que inicias sesión no se puede cambiar aquí.",
+      "unsaved": "Cambios sin guardar",
+      "verifyBody": "Necesitas un correo verificado para comprar o vender boletos. Te enviaremos un enlace a {email}. Funciona durante 24 horas.",
+      "verifySent": "Correo enviado"
+    },
+    "security": {
+      "title": "Seguridad",
+      "description": "Tu contraseña y los dispositivos donde tienes sesión iniciada.",
+      "passwordNote": "Al cambiarla se cierra tu sesión en todos tus dispositivos, incluido este.",
+      "signOutTitle": "Cerrar sesión en todos lados",
+      "signOutDescription": "Cierra todas tus sesiones en la web y en la app, incluida esta. Tendrás que volver a iniciar sesión en cada dispositivo.",
+      "signOutHold": "Mantén presionado para cerrar todas las sesiones",
+      "signOutHolding": "Sigue presionando para cerrar sesión…",
+      "signingOut": "Cerrando sesión…",
+      "signOutFailed": "No pudimos cerrar tus sesiones."
+    },
+    "auth": {
+      "passwordsMatch": "Las contraseñas coinciden",
+      "passwordsDiffer": "Las contraseñas todavía no coinciden",
+      "nextTitle": "Qué sigue",
+      "forgotStep1": "Escribe el correo con el que inicias sesión.",
+      "forgotStep2": "Si hay una cuenta con ese correo, te enviamos un enlace para restablecer tu contraseña. El enlace funciona durante 30 minutos.",
+      "forgotStep3": "Abre el enlace y elige una contraseña nueva. Después se cerrará tu sesión en tus otros dispositivos.",
+      "resetTipsTitle": "Toma en cuenta",
+      "resetTip1": "Los enlaces para restablecer funcionan durante 30 minutos. Si el tuyo ya venció, pide otro.",
+      "resetTip2": "Después del cambio, se cierra la sesión en todos los dispositivos conectados a tu cuenta.",
+      "resetTip3": "Usa una contraseña que no uses en ningún otro sitio.",
+      "verifyWhyTitle": "Sobre la verificación del correo",
+      "verifyWhy1": "Al verificarlo confirmas que este correo es tuyo.",
+      "verifyWhy2": "Los enlaces de verificación funcionan durante 24 horas.",
+      "verifyWhy3": "Si tu enlace ya venció, envía uno nuevo desde la configuración de tu cuenta."
+    },
+    "privacy": {
+      "title": "Datos y privacidad",
+      "description": "Descarga una copia de tus datos o cierra tu cuenta.",
+      "includedTitle": "Qué incluye",
+      "included1": "Un archivo ZIP con un README y los datos de tu cuenta (account.json).",
+      "included2": "Un archivo JSON por cada tipo de registro vinculado a tu cuenta.",
+      "included3": "No se incluyen secretos de seguridad: hashes de contraseña y de tokens de inicio de sesión, credenciales de notificaciones ni secretos de los códigos QR de los boletos."
+    },
+    "deletion": {
+      "whatTitle": "Qué se borra",
+      "what1": "Tu perfil, tus datos de inicio de sesión y cualquier enlace pendiente de inicio de sesión, verificación o restablecimiento.",
+      "what2": "Las suscripciones a notificaciones en todos tus dispositivos y tus conversaciones con soporte.",
+      "what3": "Los registros de compras y ventas pueden conservarse cuando lo exijan la contabilidad, los reembolsos, las disputas u obligaciones legales.",
+      "holding": "Sigue presionando para borrar…",
+      "holdToDelete": "Mantén presionado para borrar definitivamente"
+    },
+    "notifications": {
+      "description": "Notificaciones push para este navegador o la app instalada.",
+      "switchLabel": "Notificaciones push en este dispositivo",
+      "perDevice": "Este ajuste solo aplica al dispositivo que estás usando. Actívalo por separado en cada celular o computadora.",
+      "status": {
+        "loading": "Revisando",
+        "unsupported": "No compatible",
+        "ios_install_required": "Requiere instalar",
+        "denied": "Bloqueadas",
+        "disabled": "Desactivadas",
+        "enabled": "Activadas",
+        "error": "No se pudo actualizar"
+      }
+    },
+    "support": {
+      "filterLabel": "Filtrar tickets",
+      "tabActive": "Activos",
+      "tabClosed": "Cerrados",
+      "tabAll": "Todos",
+      "noActiveTitle": "No tienes tickets abiertos",
+      "noActiveDescription": "¿Necesitas ayuda? Escríbenos y sigue la respuesta aquí.",
+      "noClosedTitle": "No hay tickets cerrados",
+      "noClosedDescription": "Los tickets pasan aquí cuando se resuelven o se cierran.",
+      "statActive": "Activos",
+      "statWaiting": "Esperan tu respuesta",
+      "statUnread": "Respuestas nuevas",
+      "faqEyebrow": "Ayuda",
+      "faqTitle": "Preguntas frecuentes",
+      "faqStatusesQ": "¿Qué significa cada estado del ticket?",
+      "faqStatusesA1": "Esperando a soporte: recibimos tu último mensaje y nos toca responder.",
+      "faqStatusesA2": "Esperando tu respuesta: el equipo de soporte ya contestó y puede necesitar más información.",
+      "faqStatusesA3": "Resuelto: creemos que ya quedó. Si no es así, responde y el ticket se vuelve a abrir. Los tickets cerrados ya no aceptan respuestas, así que abre uno nuevo.",
+      "faqReplyQ": "¿Dónde veré la respuesta?",
+      "faqReplyA": "Las respuestas aparecen en la conversación del ticket, y en tu lista el ticket se marca como \"Respuesta nueva\".",
+      "faqHowQ": "¿Cómo funciona la reventa en Ticket-Tock?",
+      "faqSafeQ": "¿Puedo pagarle directamente al vendedor?",
+      "faqProblemQ": "¿Qué pasa si no me llega el boleto?",
+      "faqPayoutQ": "¿Cuándo les pagan a los vendedores?",
+      "messageTooShort": "{count, plural, one {Falta # carácter} other {Faltan # caracteres}}",
+      "messageCount": "{count, number} / {max, number}",
+      "tipsTitle": "Para recibir respuesta más rápido",
+      "tip1": "Elige el tema que mejor describa tu caso.",
+      "tip2": "Si es sobre una compra o venta, incluye el número de orden, el nombre del evento y la fecha.",
+      "tip3": "Cuéntanos qué esperabas que pasara y qué pasó en realidad.",
+      "tipNever": "Nunca compartas tu contraseña ni los datos completos de tu tarjeta en un ticket.",
+      "messageTotal": "{count, plural, one {# mensaje} other {# mensajes}}",
+      "showEarlier": "{count, plural, one {Ver # mensaje anterior} other {Ver # mensajes anteriores}}",
+      "hideEarlier": "Ocultar mensajes anteriores",
+      "statusHint": {
+        "open": "Tu ticket está en la fila. Alguien del equipo de soporte te responderá aquí.",
+        "in_progress": "El equipo de soporte está trabajando en esto.",
+        "waiting_on_customer": "El equipo de soporte respondió y espera tu respuesta. Contesta abajo para avanzar.",
+        "waiting_on_support": "Recibimos tu último mensaje. La siguiente respuesta aparecerá aquí.",
+        "resolved": "Marcado como resuelto. Si no es así, responde abajo y el ticket se vuelve a abrir.",
+        "closed": "Este ticket está cerrado. Abre uno nuevo si todavía necesitas ayuda."
+      },
+      "closedCount": "Cerrados ({count})",
+      "messageHint": "¿Es sobre una compra o venta? Incluye el número de orden, el nombre del evento y la fecha."
+    },
+    "tockmission": {
+      "towardMinimum": "Avance hacia el retiro mínimo",
+      "pendingQ": "¿Cuándo estarán disponibles mis ganancias pendientes?"
+    },
+    "team": {
+      "eyebrow": "Invitación al equipo"
+    }
+  }
+}

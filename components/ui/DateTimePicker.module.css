@@ -1,0 +1,107 @@
+/* Shared by Calendar, DateTimePicker and PickerDialog. */
+.dialog {
+  width: min(41rem, calc(100vw - 2rem));
+  max-width: none;
+  max-height: min(44rem, calc(100dvh - 2rem));
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--foreground);
+  background: var(--surface);
+  text-align: left;
+}
+.dialog[data-size="date"] { width: min(24rem, calc(100vw - 2rem)); }
+.dialog::backdrop { background: rgb(0 0 0 / .72); }
+.dialog[open] { animation: open 180ms var(--ease-out-board); }
+@keyframes open { from { opacity: 0; transform: translateY(10px); } }
+
+.arrow {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: 6px;
+  color: white;
+}
+.arrow:hover:not(:disabled) { background: #26282b; }
+.arrow:disabled { opacity: .3; }
+
+/* Room for six weeks, so the arrows stay put from month to month. */
+.grid { min-height: 18.25rem; }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+.day {
+  position: relative;
+  width: 100%;
+  height: 2.75rem;
+  border-radius: 6px;
+  color: white;
+  font-size: .9375rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.day:hover:not(:disabled) { background: #26282b; }
+.day:disabled { color: #6d6f74; font-weight: 450; }
+.day[data-today] { box-shadow: inset 0 0 0 1px #84878b; }
+.day[data-marked]:not(:disabled)::after {
+  content: "";
+  position: absolute;
+  bottom: .3rem;
+  left: calc(50% - .15rem);
+  width: .3rem;
+  height: .3rem;
+  border-radius: 50%;
+  background: var(--lime);
+}
+.day[data-selected], .day[data-selected]:hover { color: var(--background); background: var(--lime); box-shadow: none; font-weight: 800; }
+.day[data-selected]::after { background: var(--background) !important; }
+
+.body { display: grid; grid-template-columns: minmax(0, 1fr) 13.5rem; }
+.time { display: flex; min-height: 0; flex-direction: column; border-left: 1px solid var(--line); padding-left: 1.25rem; }
+.columns { display: flex; flex: 1; gap: .5rem; min-height: 0; }
+.column {
+  position: relative;
+  flex: 1;
+  height: 16.25rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--background);
+}
+.column[data-short] { height: auto; align-self: flex-start; overflow: hidden; }
+.option {
+  display: grid;
+  height: 2.75rem;
+  place-items: center;
+  color: #d0d1d4;
+  cursor: pointer;
+  font-family: var(--font-numbers), monospace;
+  font-size: .9375rem;
+  font-weight: 700;
+}
+.option:hover { background: #1f2023; color: white; }
+.option[aria-selected="true"] { color: var(--background); background: var(--lime); }
+.steps { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog[open] { animation: none; }
+}
+
+@media (max-width: 40rem) {
+  /* A sheet at the thumb, one step at a time: the day, then the time. */
+  .dialog, .dialog[data-size="date"] {
+    width: 100vw;
+    max-height: 92dvh;
+    margin: auto 0 0;
+    border-width: 1px 0 0;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .body { grid-template-columns: minmax(0, 1fr); }
+  .time { border-left: 0; padding-left: 0; }
+  .steps { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem; }
+  .body[data-step="date"] > .time, .body[data-step="time"] > :not(.time) { display: none; }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.tickettock.mobile",
+      "sha256_cert_fingerprints": [
+        "97:3D:4E:93:33:E1:95:06:BD:08:AA:5A:9C:31:59:AE:66:20:A5:17:07:B5:C5:73:94:2F:35:F2:A1:FD:E8:8C"
+      ]
+    }
+  }
+]

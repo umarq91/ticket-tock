@@ -1,0 +1,129 @@
+{
+  "UiDiscovery": {
+    "trust": {
+      "label": "Why buy here",
+      "reviewed": "Every listing reviewed by our team",
+      "transfer": "Official Ticketmaster transfer",
+      "held": "Seller paid only after the event"
+    },
+    "filters": {
+      "sortLabel": "Sort tickets",
+      "budgetLabel": "Maximum total price",
+      "anyPrice": "Any price",
+      "upTo": "Up to {price}",
+      "active": "Active filters",
+      "remove": "Remove filter: {label}",
+      "clearAll": "Clear all",
+      "query": "“{q}”",
+      "showing": "Showing {from}–{to} of {total}",
+      "budgetNote": "Budget filters only include tickets priced in MXN.",
+      "open": "Filters"
+    },
+    "board": {
+      "viewLabel": "Which tickets to show",
+      "all": "All on this page",
+      "saved": "Saved",
+      "savedHint": "Saved tickets are remembered on this device only.",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "transfer": "Ticketmaster transfer",
+      "total": "Total"
+    },
+    "steps": {
+      "title": "How TockTrade works",
+      "buy": {
+        "title": "Buy through our checkout",
+        "body": "Pick a ticket and pay with Ticket-Tock's secure checkout. The price you see already includes the service charge."
+      },
+      "transfer": {
+        "title": "Get it in Ticketmaster",
+        "body": "The seller sends the ticket to your Ticketmaster account within 24 hours of your payment, and always before the event starts."
+      },
+      "protect": {
+        "title": "Protected until after the show",
+        "body": "We hold the seller's money until after the event. If the ticket doesn't arrive or doesn't work, report it and we review it before anyone is paid."
+      }
+    },
+    "empty": {
+      "reset": "Reset filters"
+    },
+    "faq": {
+      "title": "Questions before you buy",
+      "price": {
+        "q": "What does the price include?",
+        "a": "The price on each ticket is the total you pay, including Ticket-Tock's service charge. On the event page you can see the ticket price and the service charge separately before you go to checkout."
+      },
+      "delivery": {
+        "q": "How do I receive my ticket?",
+        "a": "After you pay, the seller transfers the ticket to your Ticketmaster account. They have 24 hours from your payment, and at the latest 30 minutes before the event starts. If it isn't sent in time, you're refunded automatically."
+      },
+      "hold": {
+        "q": "Is the ticket reserved while I pay?",
+        "a": "Yes. When you start checkout, the ticket is held for you for 30 minutes so nobody else can buy it while you pay."
+      },
+      "date": {
+        "q": "Why do you ask me to confirm the date?",
+        "a": "Before checkout we show the event date and time and ask you to confirm it matches the ticket you want. We won't open checkout without that confirmation, which helps avoid buying a ticket for the wrong show."
+      },
+      "cutoff": {
+        "q": "Until when can I buy?",
+        "a": "Tickets delivered by Ticketmaster transfer stop selling 1 hour before the event starts, so the seller has time to send them."
+      },
+      "problem": {
+        "q": "What if something goes wrong?",
+        "a": "Report it from My purchases and sales. You can report a missing transfer before the event, and problems at the door, like being turned away, until 24 hours after it starts. A report pauses the seller's payout until it's decided, and the seller has 48 hours to respond."
+      },
+      "direct": {
+        "q": "Can I pay the seller directly?",
+        "a": "No. Only pay through Ticket-Tock's checkout: that is what keeps your money protected. Never send money to a seller or buy a screenshot or a forwarded QR code. Our manual review reduces risk, but it is not verification by the ticket issuer."
+      },
+      "sell": {
+        "q": "How does selling work?",
+        "a": "List an eligible Ticketmaster ticket with your evidence. Our team reviews it before it's published. When it sells, you transfer it in Ticketmaster and are paid after the event, once the protection period ends and any report is resolved."
+      }
+    },
+    "offer": {
+      "lowest": "Lowest price",
+      "yours": "Your listing",
+      "selected": "Selected",
+      "compare": "Prices include the service charge. Pick one to see the breakdown.",
+      "summary": "Your ticket",
+      "ticketPrice": "Ticket price",
+      "serviceCharge": "Service charge",
+      "total": "Total",
+      "totalNote": "This is the full amount charged at checkout.",
+      "salesClose": "Sales close",
+      "sendBy": "Seller sends it by",
+      "sendByValue": "24 h after payment, at the latest {time}",
+      "afterTitle": "What happens after you pay",
+      "pay": {
+        "title": "Your ticket is held while you pay",
+        "body": "Checkout reserves the ticket for you for 30 minutes. You confirm the event date first, then pay securely."
+      },
+      "send": {
+        "title": "The seller sends it in Ticketmaster",
+        "body": "They have 24 hours from your payment, and at the latest until {time}. If it isn't sent in time, you're refunded automatically."
+      },
+      "accept": {
+        "title": "You accept it in Ticketmaster",
+        "body": "Accept the transfer in your Ticketmaster account. Confirming receipt in Ticket-Tock is optional."
+      },
+      "protect": {
+        "title": "Your money stays protected",
+        "body": "The seller is paid only after the event. If the ticket doesn't arrive or doesn't work, report it from My purchases and sales.",
+        "short": "The seller is paid only after the event."
+      },
+      "qr": {
+        "title": "You get the QR code in Ticket-Tock",
+        "body": "The ticket's QR code is delivered to you in Ticket-Tock right after payment."
+      },
+      "redirecting": "Taking you to checkout…",
+      "all": "All tickets for this event",
+      "refund": "If it isn't sent in time, you're refunded automatically."
+    },
+    "loading": {
+      "label": "Loading tickets"
+    },
+    "browse": "Browse tickets"
+  }
+}

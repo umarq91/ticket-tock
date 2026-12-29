@@ -1,0 +1,233 @@
+{
+  "NoticesPlatform": {
+    "accountPasswordChanged": {
+      "title": "Your password was changed",
+      "body": "If this wasn't you, reset your password now and contact support."
+    },
+    "accountSignedOutEverywhere": {
+      "title": "You signed out on all devices",
+      "body": "If this wasn't you, change your password now."
+    },
+    "orderPaid": {
+      "title": "{quantity, plural, one {Your ticket for {event} is ready} other {Your # tickets for {event} are ready}}",
+      "body": "Open your order to see the QR code for the entrance."
+    },
+    "refundRejected": {
+      "title": "Your refund for {event} was not approved",
+      "body": "{hasNote, select, yes {Reason: “{note}”.} other {Contact support if you have questions.}} Your ticket is still valid."
+    },
+    "refundSucceeded": {
+      "title": "You were refunded for {event}",
+      "body": "{amount} went back the same way you paid. Your bank may take a few days to show it."
+    },
+    "refundDelayed": {
+      "title": "Your refund for {event} is delayed",
+      "body": "The refund of {amount} didn't go through. Our team is looking into it."
+    },
+    "eventCancelled": {
+      "title": "{event} was cancelled",
+      "body": "You'll be refunded the same way you paid.{hasNote, select, yes { Reason: “{note}”.} other {}}"
+    },
+    "eventRescheduled": {
+      "title": "{event} has a new date",
+      "body": "It now starts {startsAt}. Your ticket is still valid."
+    },
+    "resaleBought": {
+      "title": "Your ticket for {event} is ready",
+      "body": "You bought it on resale. Open your tickets to see the QR code for the entrance."
+    },
+    "resaleRefunded": {
+      "title": "Your refund for {event} is on its way",
+      "body": "The event was cancelled. We're returning {amount} to the card you paid with."
+    },
+    "resaleSold": {
+      "title": "You sold your ticket for {event}",
+      "body": "The buyer has it now. You'll receive {amount} after the event."
+    },
+    "resaleSaleCancelled": {
+      "title": "Your sale for {event} was cancelled",
+      "body": "The event was cancelled and the buyer is being refunded, so this sale won't be paid."
+    },
+    "resalePaidOut": {
+      "title": "You were paid for {event}",
+      "body": "{amount} is on its way to the card you bought the ticket with."
+    },
+    "promoterApproved": {
+      "title": "Your promoter account was approved",
+      "body": "You can publish events and sell tickets now."
+    },
+    "promoterRejected": {
+      "title": "Your promoter account was not approved",
+      "body": "You can't publish events for now. Contact support if you think this is a mistake."
+    },
+    "eventPublished": {
+      "title": "{event} is published",
+      "body": "It passed review and people can buy tickets now."
+    },
+    "eventRejected": {
+      "title": "{event} needs changes",
+      "body": "{hasNote, select, yes {Reviewer's note: “{note}”.} other {Open the event to see what to change.}} Then submit it again.",
+      "cta": "Edit event"
+    },
+    "eventCancellationDeclined": {
+      "title": "{event} was not cancelled",
+      "body": "We turned down the cancellation request, so the event stays as it was before."
+    },
+    "eventCancelledPromoter": {
+      "title": "{event} was cancelled",
+      "body": "Sales are closed and every buyer is being refunded.{hasNote, select, yes { Reason: “{note}”.} other {}}"
+    },
+    "eventRescheduledPromoter": {
+      "title": "The date of {event} changed",
+      "body": "It now starts {startsAt}. We told everyone with a ticket, and your payout moves with the event."
+    },
+    "ticketsSold": {
+      "title": "{quantity, plural, one {You sold a ticket for {event}} other {You sold # tickets for {event}}}",
+      "body": "Ticket sales: {amount}, before fees."
+    },
+    "promoterRefundOwed": {
+      "title": "A refund for {event} left you owing {amount}",
+      "body": "You had already been paid for that sale. It comes out of your next payout, or you can pay it now."
+    },
+    "promoterDisputeOpened": {
+      "title": "A buyer's bank disputed a payment for {event}",
+      "body": "{amount} is in dispute. We're handling it with the bank. If it's lost, the amount comes out of your balance."
+    },
+    "promoterDisputeWon": {
+      "title": "The dispute for {event} was closed in your favour",
+      "body": "You keep the {amount} from that sale."
+    },
+    "promoterDisputeLost": {
+      "title": "The dispute for {event} was lost",
+      "body": "The bank returned {amount} to the buyer, and it came out of your balance."
+    },
+    "earlyPayoutRejected": {
+      "title": "Your early payout was not approved",
+      "body": "The {amount} you asked for will be paid on its normal date."
+    },
+    "earlyPayoutCancelled": {
+      "title": "Your early payout request was cancelled",
+      "body": "Your balance changed after you asked for {amount}. You can send a new request."
+    },
+    "settlementPaid": {
+      "title": "Your payout was sent",
+      "body": "{amount} is on its way to your bank account."
+    },
+    "settlementAccountProblem": {
+      "title": "Check your payout account to get paid",
+      "body": "We couldn't send you {amount}. Review your payout details and we'll try again.",
+      "cta": "Review payout details"
+    },
+    "balanceCredited": {
+      "title": "{amount} was added to your balance",
+      "body": "Our team made this adjustment. Contact support if you have questions."
+    },
+    "balanceDebited": {
+      "title": "{amount} was taken from your balance",
+      "body": "Our team made this adjustment. Contact support if you have questions."
+    },
+    "repaymentPaid": {
+      "title": "We received your payment of {amount}",
+      "body": "It was added to your balance."
+    },
+    "repaymentFailed": {
+      "title": "Your payment of {amount} didn't go through",
+      "body": "Nothing was added to your balance. You can try again."
+    },
+    "teamInvited": {
+      "title": "{team} invited you to their team",
+      "body": "Accept by {deadlineAt} to help run their events.",
+      "cta": "See invite"
+    },
+    "teamJoined": {
+      "title": "{member} joined {team}",
+      "body": "They accepted the invite and can start now."
+    },
+    "teamRemoved": {
+      "title": "You're no longer on the {team} team",
+      "body": "You can't open their events any more."
+    },
+    "tockCreditEarned": {
+      "title": "You earned {amount} in TockCredit",
+      "body": "The price of your ticket for {event} dropped. You can use the credit after the event."
+    },
+    "tockCreditExpiring": {
+      "title": "Your TockCredit runs out soon",
+      "body": "Use your {amount} by {expiresAt}."
+    },
+    "referralJoined": {
+      "title": "Someone joined with your code",
+      "body": "You'll earn when they buy tickets."
+    },
+    "referralAvailable": {
+      "title": "{amount} from TockMission is ready",
+      "body": "These earnings are confirmed and count towards your next withdrawal."
+    },
+    "referralHeld": {
+      "title": "{amount} from TockMission is on hold",
+      "body": "Our team is reviewing these earnings. You can't withdraw them for now."
+    },
+    "referralReversed": {
+      "title": "{amount} was taken off your TockMission earnings",
+      "body": "The purchase they came from was refunded, disputed or reviewed by our team."
+    },
+    "referralPaid": {
+      "title": "Your TockMission withdrawal was sent",
+      "body": "{amount} is on its way to your bank account."
+    },
+    "referralPayoutFailed": {
+      "title": "Your TockMission withdrawal didn't go through",
+      "body": "The {amount} is back in your balance. You can try again."
+    },
+    "adminEventReview": {
+      "title": "Review {event}",
+      "body": "A promoter sent it for approval. It starts {startsAt}.",
+      "cta": "Review event"
+    },
+    "adminEventCancellation": {
+      "title": "Decide whether to cancel {event}",
+      "body": "Sales are paused until you decide. Approving refunds every buyer.{hasNote, select, yes { Reason: “{note}”.} other {}}",
+      "cta": "Review request"
+    },
+    "adminPromoterReview": {
+      "title": "Review promoter {promoter}",
+      "body": "They can't publish events until you approve the account.",
+      "cta": "Review promoter"
+    },
+    "adminTicketRefundReview": {
+      "title": "Review a refund for {event}",
+      "body": "A buyer asked for {amount} back.",
+      "cta": "Review refund"
+    },
+    "adminTicketRefundFailed": {
+      "title": "A ticket refund for {event} failed",
+      "body": "Stripe could not return {amount} to the buyer. Open refunds to see why and try again.",
+      "cta": "View refunds"
+    },
+    "adminTicketDispute": {
+      "title": "Answer a card dispute for {event}",
+      "body": "The buyer's bank disputes {amount}. {hasDeadlineAt, select, yes {Send the evidence in Stripe by {deadlineAt}.} other {Send the evidence in Stripe.}}",
+      "cta": "View event"
+    },
+    "adminEarlyPayoutReview": {
+      "title": "{promoter} asked for an early payout",
+      "body": "Approve or reject the transfer of {amount}.",
+      "cta": "Review payout"
+    },
+    "adminEarlyPayoutStuck": {
+      "title": "Retry the early payout for {promoter}",
+      "body": "It was approved, but the transfer of {amount} could not be prepared.",
+      "cta": "Retry payout"
+    },
+    "adminSettlementFailed": {
+      "title": "The payout to {promoter} failed",
+      "body": "{amount} was not sent ({number}). It is retried every hour; check the account in Stripe.",
+      "cta": "View promoters"
+    },
+    "adminResalePayoutFailed": {
+      "title": "A resale payout for {event} failed",
+      "body": "The seller didn't get {amount} and it won't be retried. Send it in Stripe.",
+      "cta": "View event"
+    }
+  }
+}

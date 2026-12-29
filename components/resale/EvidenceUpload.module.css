@@ -1,0 +1,33 @@
+.upload {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 0.5rem;
+  border: 1px solid #55575c;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.upload::file-selector-button {
+  min-height: 46px;
+  margin-right: 0.75rem;
+  border-right: 1px solid #55575c;
+  background: rgb(255 255 255 / 6%);
+  color: var(--foreground);
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  cursor: inherit;
+}
+.upload:enabled:hover::file-selector-button {
+  background: rgb(255 255 255 / 12%);
+}
+.upload:disabled {
+  cursor: not-allowed;
+}

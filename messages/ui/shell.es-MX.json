@@ -1,0 +1,65 @@
+{
+  "UiShell": {
+    "nav": {
+      "browse": "Explorar",
+      "yourAccount": "Tu cuenta",
+      "menuTitle": "Menú"
+    },
+    "footer": {
+      "tagline": "Reventa para fans a quienes les cambiaron los planes. Una persona revisa cada publicación antes de que aparezca, los boletos se mandan por la transferencia oficial y al vendedor se le paga cuando termina el periodo de protección del comprador.",
+      "columns": {
+        "buy": "Comprar",
+        "sell": "Vender",
+        "help": "Ayuda",
+        "legal": "Legal"
+      },
+      "links": {
+        "allTickets": "Todos los boletos",
+        "support": "Contactar a soporte",
+        "account": "Mi cuenta"
+      },
+      "language": "Idioma",
+      "contact": "Escríbenos",
+      "backToTop": "Volver arriba"
+    },
+    "error": {
+      "tips": {
+        "purchase": "Si pasó mientras pagabas, revisa tus compras antes de volver a intentarlo."
+      },
+      "viewPurchases": "Ver mis compras",
+      "contactSupport": "Contactar a soporte"
+    },
+    "unauthorised": {
+      "reasonsTitle": "Por qué puede pasar",
+      "reasons": {
+        "signedOut": "No has iniciado sesión o tu sesión expiró.",
+        "role": "Esta página es solo para cuentas con un rol específico, como soporte o administración.",
+        "otherAccount": "Iniciaste sesión con una cuenta distinta a la que necesitas."
+      },
+      "contactSupport": "Contactar a soporte"
+    },
+    "authError": {
+      "eyebrow": "Inicio de sesión",
+      "code": "Código: {code}",
+      "nextTitle": "Qué hacer ahora",
+      "hints": {
+        "configuration": "El problema es de nuestro lado. Espera unos minutos y vuelve a intentarlo.",
+        "accessDenied": "Si crees que es un error, contacta a soporte.",
+        "verification": "Los enlaces de verificación caducan y solo sirven una vez. Inicia sesión y pide uno nuevo desde tu cuenta.",
+        "invalidCredentials": "Revisa que no haya errores de escritura o restablece tu contraseña si no la recuerdas.",
+        "accountNotLinked": "Inicia sesión con el mismo método que usaste al crear la cuenta.",
+        "sessionRequired": "Inicia sesión para continuar.",
+        "default": "Vuelve a intentarlo. Si sigue pasando, contacta a soporte."
+      },
+      "forgotPassword": "Restablecer mi contraseña"
+    },
+    "legal": {
+      "onThisPage": "En esta página",
+      "jumpTo": "Ir a una sección",
+      "sections": "{count, plural, one {# sección} other {# secciones}}",
+      "readingTime": "Lectura de unos {minutes} min",
+      "backToTop": "Volver arriba",
+      "otherDocuments": "Otros documentos legales"
+    }
+  }
+}

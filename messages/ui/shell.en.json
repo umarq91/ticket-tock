@@ -1,0 +1,65 @@
+{
+  "UiShell": {
+    "nav": {
+      "browse": "Browse",
+      "yourAccount": "Your account",
+      "menuTitle": "Menu"
+    },
+    "footer": {
+      "tagline": "Resale for fans whose plans changed. Each listing is reviewed by a person before it goes live, tickets move through the official transfer, and sellers are paid after the buyer's protection period.",
+      "columns": {
+        "buy": "Buy",
+        "sell": "Sell",
+        "help": "Help",
+        "legal": "Legal"
+      },
+      "links": {
+        "allTickets": "All tickets",
+        "support": "Contact support",
+        "account": "My account"
+      },
+      "language": "Language",
+      "contact": "Write to us",
+      "backToTop": "Back to top"
+    },
+    "error": {
+      "tips": {
+        "purchase": "If this happened during a payment, check your purchases before you try again."
+      },
+      "viewPurchases": "View my purchases",
+      "contactSupport": "Contact support"
+    },
+    "unauthorised": {
+      "reasonsTitle": "Why this can happen",
+      "reasons": {
+        "signedOut": "You're not signed in, or your session has expired.",
+        "role": "This page is only for accounts with a specific role, such as support or admin.",
+        "otherAccount": "You're signed in with a different account than the one you need."
+      },
+      "contactSupport": "Contact support"
+    },
+    "authError": {
+      "eyebrow": "Sign-in",
+      "code": "Code: {code}",
+      "nextTitle": "What to do next",
+      "hints": {
+        "configuration": "This is on our side. Wait a few minutes and try again.",
+        "accessDenied": "If you think this is a mistake, contact support.",
+        "verification": "Verification links expire and work only once. Sign in and request a new link from your account.",
+        "invalidCredentials": "Check for typos, or reset your password if you've forgotten it.",
+        "accountNotLinked": "Sign in with the same method you used when you created the account.",
+        "sessionRequired": "Sign in to continue.",
+        "default": "Try again. If it keeps happening, contact support."
+      },
+      "forgotPassword": "Reset my password"
+    },
+    "legal": {
+      "onThisPage": "On this page",
+      "jumpTo": "Jump to a section",
+      "sections": "{count, plural, one {# section} other {# sections}}",
+      "readingTime": "About {minutes} min read",
+      "backToTop": "Back to top",
+      "otherDocuments": "Other legal documents"
+    }
+  }
+}

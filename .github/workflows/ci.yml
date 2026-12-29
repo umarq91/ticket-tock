@@ -1,0 +1,196 @@
+name: CI
+
+# Checks every pull request into main or staging: type check, lint, staging safety tests,
+# and production builds with live-like and staging settings.
+#
+# Safety:
+# - Read-only: the token can only read repository contents. No job pushes,
+#   comments, deploys or publishes anything.
+# - No secrets: the workflow uses none, so it holds no Vercel, Expo, Stripe,
+#   MongoDB or other credentials.
+# - Dummy settings only: every service address points at this runner
+#   (127.0.0.1), where nothing is listening, or is an invalid dummy value.
+#   The builds don't need a database.
+# The runner can still reach the internet to download npm packages and the
+# Google Fonts that next/font fetches during builds.
+
+on:
+  pull_request:
+    branches: [main, staging]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+  # ---- dummy settings shared by every job (none are real) ----
+  MONGODB_URI: mongodb://127.0.0.1:27017
+  AUTH_SECRET: ci-dummy-auth-secret-0000000000000000
+  MOBILE_AUTH_SECRET: ci-dummy-mobile-secret-000000000000
+  TICKET_QR_SECRET: ci-dummy-qr-secret-00000000000000000
+  STRIPE_WEBHOOK_SECRET: whsec_ci_dummy
+  STRIPE_CONNECT_WEBHOOK_SECRET: whsec_ci_dummy
+  STRIPE_CONNECT_ENABLED: "false"
+  UPSTASH_REDIS_REST_URL: http://127.0.0.1:9
+  UPSTASH_REDIS_REST_TOKEN: ci-dummy
+  S3_BUCKET: ci-dummy-bucket
+  S3_REGION: us-east-1
+  S3_ACCESS_KEY_ID: ci-dummy
+  S3_SECRET_ACCESS_KEY: ci-dummy
+  S3_PUBLIC_BASE_URL: http://127.0.0.1:9/ci-dummy-bucket
+  RESEND_API_KEY: re_ci_dummy
+  EMAIL_FROM: CI <ci@example.invalid>
+  MAPBOX_ACCESS_TOKEN: ci-dummy
+  DEEPL_API_KEY: ci-dummy
+  AUTH_GOOGLE_ID: ci-dummy.apps.googleusercontent.com
+  AUTH_GOOGLE_SECRET: ci-dummy
+  AUTH_APPLE_ID: ci.dummy
+  AUTH_APPLE_SECRET: ci-dummy
+  GOOGLE_IOS_CLIENT_ID: ci-dummy
+  GOOGLE_ANDROID_CLIENT_ID: ci-dummy
+  APPLE_IOS_CLIENT_ID: ci.dummy
+  APPLE_SERVICE_ID: ci.dummy
+  VAPID_SUBJECT: mailto:ci@example.invalid
+  NEXT_PUBLIC_VAPID_PUBLIC_KEY: ci-dummy
+  VAPID_PRIVATE_KEY: ci-dummy
+  NEXT_PUBLIC_UBER_CLIENT_ID: ci-dummy
+  NEXT_PUBLIC_INSTAGRAM_URL: https://example.invalid
+  NEXT_PUBLIC_PROMOTER_CONTACT_URL: https://example.invalid
+  REFUND_CUTOFF_HOURS: "48"
+  RESALE_COMMISSION_RATE_BPS: "1000"
+  CRON_SECRET: ci-dummy-cron-secret-000000000000000
+
+jobs:
+  typecheck:
+    name: TypeScript check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Lint
+        # Same rules as `npm run lint`; each error is also posted as a
+        # pull request annotation.
+        run: |
+          set +e
+          npx eslint --format json --output-file eslint-report.json > eslint-output.log 2>&1
+          status=$?
+          set -e
+          node scripts/report-eslint.mjs eslint-report.json eslint-output.log "$status"
+
+  staging-safety-tests:
+    name: Staging safety tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run test:staging-safety
+      - name: TockMission tests
+        run: npm run test:tockmission
+      - name: Payout tests
+        run: npm run test:payouts
+      - run: npm run test:reseller-payouts
+      - run: npm run test:cantina-rules
+      - name: TockTrade fee tests
+        run: npm run test:resale-fees
+      - name: TockTrade other-app protection tests
+        run: npm run test:other-app-protections
+      - name: Staging build with a live-looking Stripe key must fail
+        env:
+          DEPLOY_ENV: staging
+          STRIPE_SECRET_KEY: sk_live_ci_dummy_not_a_real_key
+          MONGODB_DB_NAME: ci_staging
+          APP_URL: https://staging.example.invalid
+          NEXT_PUBLIC_APP_URL: https://staging.example.invalid
+          AUTH_URL: https://staging.example.invalid
+        run: |
+          if npx next build > build.log 2>&1; then
+            echo "::error::The staging build succeeded with a live-looking Stripe key. The safeguard did not work."
+            exit 1
+          fi
+          if ! grep -q "Staging build stopped" build.log; then
+            echo "::error::The build failed, but not because of the staging safeguard."
+            tail -40 build.log
+            exit 1
+          fi
+          echo "As expected, the staging build was stopped:"
+          grep -A6 "Staging build stopped" build.log | head -8
+
+  build:
+    name: Build (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: live settings
+            deploy_env: ""
+            stripe_key: sk_test_ci_dummy_not_a_real_key
+            db_name: ci_live_like
+            app_url: http://localhost:3000
+          - name: staging settings
+            deploy_env: staging
+            stripe_key: sk_test_ci_dummy_not_a_real_key
+            db_name: ci_staging
+            app_url: https://staging.example.invalid
+    env:
+      DEPLOY_ENV: ${{ matrix.deploy_env }}
+      STRIPE_SECRET_KEY: ${{ matrix.stripe_key }}
+      MONGODB_DB_NAME: ${{ matrix.db_name }}
+      APP_URL: ${{ matrix.app_url }}
+      NEXT_PUBLIC_APP_URL: ${{ matrix.app_url }}
+      AUTH_URL: ${{ matrix.app_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build
+        run: |
+          set +e
+          npm run build > build.log 2>&1
+          status=$?
+          set -e
+          tail -80 build.log
+          if [ "$status" -ne 0 ]; then
+            node scripts/ci-annotate-log.mjs "Build failed (${{ matrix.name }})" build.log 35
+            exit "$status"
+          fi

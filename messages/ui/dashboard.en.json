@@ -1,0 +1,236 @@
+{
+  "UiDashboard": {
+    "common": {
+      "holdHint": "Press and hold to confirm. Letting go early cancels.",
+      "saving": "Saving…"
+    },
+    "claimDecision": {
+      "noteLabel": "Note for the record (optional)",
+      "saving": "Saving the decision…",
+      "holdHint": "Hold a button to decide. Refunds and payouts start right away.",
+      "paySeller": "Pay seller",
+      "refundBuyer": "Refund buyer",
+      "error": "That didn't save. Refresh and try again."
+    },
+    "transferReview": {
+      "noteLabel": "Review note (required)",
+      "noteHint": "Write at least 5 characters to enable the decisions.",
+      "noteReady": "Ready. Approving also needs the checkbox above.",
+      "checked": "I checked that the Ticketmaster transfer is accepted or completed (not sent or pending), and that buyer email, event, date, seat and quantity match this order.",
+      "approve": "Approve completed transfer",
+      "sentOnly": "Sent only: ask for completed proof",
+      "reject": "Reject proof",
+      "error": "Could not save the review. Refresh and check the latest evidence."
+    },
+    "listingReview": {
+      "choiceLabel": "Review decision",
+      "title": "Does everything match?",
+      "yes": "Yes, it matches",
+      "no": "No, there’s a problem",
+      "endLabel": "When does the event end?",
+      "endHint": "Use the venue’s local time ({zone}).",
+      "endShortcut": "{hours} h after start",
+      "checked": "I checked that the seller owns the ticket and can transfer it through Ticketmaster. The event, seat and price match the proof, and all entry codes are hidden.",
+      "approve": "Approve and publish",
+      "publishing": "Publishing…",
+      "reasonLabel": "What should the seller fix?",
+      "reasonHint": "The seller will see this message.",
+      "reasonPlaceholder": "For example, the seat number is missing from the screenshot.",
+      "reject": "Reject listing",
+      "rejecting": "Rejecting…",
+      "errors": {
+        "invalid_event_end": "Choose an end time after the start and within seven days of it.",
+        "listing_already_reviewed_or_withdrawn": "This listing was already reviewed or removed. Refresh the list.",
+        "event_date_changed_refresh_and_review": "The event date changed. Refresh and check the new date.",
+        "invalid_evidence_or_ticket_type": "Check both documents and whether this ticket can be transferred.",
+        "event_too_soon": "There is no longer enough time to transfer this ticket.",
+        "seller_onboarding_incomplete": "The seller needs to finish account and payout setup.",
+        "access_denied": "Sign in with an admin account to review tickets.",
+        "failed": "Could not save the review. Check the details and try again.",
+        "unconfirmed": "Could not confirm your decision. Refresh the list before trying again."
+      }
+    },
+    "eventReview": {
+      "reasonCount": "{count} characters · at least {min} to reject",
+      "holdToReject": "Keep holding to reject…",
+      "rejectHint": "Rejecting needs a press and hold, and the reason is sent to the promoter.",
+      "checklistTitle": "Review checklist",
+      "checkTitle": "Title and description describe the real event, with no contact details or outside payment links.",
+      "checkDate": "Date, time zone and venue address are correct.",
+      "checkTiers": "Ticket tiers, prices and quantities look intended.",
+      "checkImages": "Cover and gallery images are appropriate and belong to this event."
+    },
+    "platformFees": {
+      "exampleTitle": "Example: a ticket priced at 100.00",
+      "exampleBuyerPays": "Customer pays",
+      "exampleCommission": "Commission",
+      "examplePromoterBase": "Promoter payout base",
+      "exampleNote": "Uses the percentages typed above, before any payment processing or tax. Only new promoters get these defaults."
+    },
+    "claims": {
+      "howTitle": "How this queue works",
+      "howProof": "Transfer proof: the seller uploaded evidence. Approve only a completed, accepted transfer.",
+      "howDecide": "Needs a decision: both sides answered, or the buyer never confirmed. Refund the buyer or pay the seller.",
+      "howWaiting": "Waiting for seller: the seller has 48 hours to reply before the buyer is refunded automatically.",
+      "proofChip": "Proof pending review",
+      "transferEmail": "Buyer transfer email",
+      "order": "Order",
+      "quantity": "Quantity",
+      "proofSent": "Proof uploaded",
+      "buyerPaid": "Buyer paid",
+      "openedOn": "Opened {date}",
+      "replyDue": "Reply due {date}",
+      "emptyProof": "Orders appear here when a seller uploads transfer proof for a sale that needs a manual check.",
+      "emptyDecide": "Claims land here when the buyer and seller disagree, or when a buyer never confirms receiving the transfer.",
+      "emptyWaiting": "When a buyer reports a problem, the claim waits here until the seller replies.",
+      "title": "Resale claims",
+      "filterLabel": "Review queue",
+      "queues": {
+        "all": "All",
+        "proof": "Transfer proof",
+        "needs_review": "Needs a decision",
+        "awaiting_seller": "Waiting for seller"
+      },
+      "clearOrder": "Show all orders",
+      "unknownEvent": "Unknown event",
+      "proofRule": "Approve only a completed, accepted transfer. Sending an invitation alone does not prove delivery.",
+      "sellerProof": "View seller proof",
+      "buyerProof": "View buyer proof",
+      "eventDate": "Event date",
+      "seat": "Section / seat",
+      "reasons": {
+        "transfer_not_received": "Transfer not received",
+        "turned_away": "Turned away at the door",
+        "ticket_invalid": "Ticket not valid",
+        "wrong_event": "Wrong date or event",
+        "other": "Other problem"
+      },
+      "autoProof": "Transfer proof or buyer notification needs review",
+      "autoUnconfirmed": "Buyer never confirmed the transfer (automatic review)",
+      "qrTicket": "QR ticket",
+      "platformTransfer": "Platform transfer",
+      "buyerSays": "Buyer",
+      "sellerSays": "Seller",
+      "noReply": "No reply",
+      "summary": "Summary",
+      "suggestRefund": "Suggested: refund the buyer",
+      "suggestPay": "Suggested: pay the seller",
+      "earlier": "Earlier report, decided for the seller before the ticket was sent: “{description}”",
+      "earlierNote": "Decision note: {note}",
+      "proofState": {
+        "missing": "The seller hasn't uploaded transfer proof. “Pay seller” closes this report and gives them up to 24 hours to transfer the ticket and upload it. If they don't, the buyer is refunded.",
+        "notApproved": "The transfer proof is not approved. “Pay seller” closes this report, but the money stays held until the proof is approved.",
+        "notified": "The transfer proof is approved and the buyer was notified by email.",
+        "notNotified": "The transfer proof is approved, but the buyer's email was not delivered. “Pay seller” releases the sale without it, so contact the buyer first."
+      },
+      "waitingRule": "If the seller doesn't reply within 48 hours, the buyer is refunded automatically."
+    },
+    "tocktrade": {
+      "emptyFiltered": "Nothing in this filter.",
+      "emptySales": "Sales appear here once a buyer pays. Expired checkouts are hidden.",
+      "emptyListings": "Listings appear here when a seller submits a ticket.",
+      "proofNotices": "Proof and notices",
+      "reviewListings": "Review listings",
+      "payoutFailed": "Stripe payout failed, retrying: {reason}",
+      "payoutsOff": "Held: Stripe payouts are switched off",
+      "proofReview": "Proof review: {status}",
+      "proofStatus": {
+        "none": "not submitted",
+        "pending": "pending",
+        "approved": "approved",
+        "sent_only": "sent only, waiting for completed proof",
+        "rejected": "rejected"
+      },
+      "sellerNotified": "Seller notified: {done, select, yes {yes} other {pending}}",
+      "buyerNotified": "Buyer notification: {status, select, delivered {delivered} waived {not delivered, released by admin} pending {pending} other {{status}}}",
+      "dispute": "Stripe dispute: {status}",
+      "refund": "Refund: {status}",
+      "sellerProof": "Seller proof",
+      "buyerProof": "Buyer proof",
+      "showAll": "Show all",
+      "needsYou": "Needs you now",
+      "reviewClaims": "Review claims",
+      "checkDates": "Check dates",
+      "answerSupport": "Answer support"
+    },
+    "verification": {
+      "emptyBody": "New listings appear here once the seller uploads the ticket and the purchase receipt.",
+      "toReview": "{count, plural, one {# to review} other {# to review}}",
+      "emailVerified": "Email verified",
+      "emailUnverified": "Email not verified",
+      "title": "Listings to review",
+      "first100": "Showing the first 100.",
+      "seat": "Section / seat",
+      "price": "Asking price",
+      "seller": "Seller",
+      "unknown": "Unknown",
+      "missing": "Missing",
+      "proofTitle": "Check the seller’s proof",
+      "proofBody": "Compare both documents with the listing: event, seat, price and order number must match. Ticketmaster hasn’t verified this listing.",
+      "viewTicket": "View ticket",
+      "viewReceipt": "View purchase receipt",
+      "orderNumber": "Ticketmaster order number",
+      "originalPrice": "Original price",
+      "sellerEmail": "Seller email",
+      "category": "Category"
+    },
+    "refunds": {
+      "oldestFirst": "Failed refunds come first, then the oldest requests. Nothing is refunded until you approve. If the order used TockCredit, part of the refund goes back as credit. The service fee is non-refundable unless its switch is on.",
+      "pendingChip": "Awaiting review",
+      "failedChip": "Refund failed",
+      "failedReason": "Reason: {reason}",
+      "failedHint": "The customer has not been paid back. Before trying again, we check that Stripe didn't already accept this refund.",
+      "retry": "Try refund again",
+      "howTitle": "How refunds work",
+      "approveStarts": "Approving starts the refund.",
+      "order": "Order",
+      "customerEmail": "Customer email"
+    },
+    "adminEvents": {
+      "needsActionTitle": "Needs your action",
+      "needsActionBody": "Cancellation requests first (sales are paused until you decide), then events waiting for review.",
+      "otherTitle": "All other events"
+    },
+    "tockmission": {
+      "referrers": "Referrers",
+      "totalsNote": "Totals add up every referrer listed below, in USD. {held, plural, =0 {No recent earnings are on hold.} one {# recent earning is on hold.} other {# recent earnings are on hold.}}",
+      "showBreakdown": "How this was calculated"
+    },
+    "support": {
+      "filterLabel": "Ticket status",
+      "unread": "New reply",
+      "emptyActive": "New support requests appear here. Resolved and closed tickets are under their own filters.",
+      "unreadCount": "{count} unread",
+      "unassignedCount": "{count} unassigned in this view"
+    },
+    "venues": {
+      "deleteHint": "Press and hold Delete to permanently remove “{name}”. This can’t be undone."
+    },
+    "home": {
+      "attentionTitle": "Needs attention",
+      "attentionClear": "Nothing is waiting: no pending promoters, refunds, cancellation requests or open support tickets.",
+      "attention": {
+        "promoters": "promoters to approve",
+        "refunds": "refunds to review",
+        "cancellations": "cancellation requests",
+        "support": "open support tickets"
+      },
+      "overviewTitle": "Overview",
+      "queuesTitle": "Queues and tools",
+      "queuesBody": "Open a queue to review and decide. Decisions that move money or can’t be undone ask you to press and hold."
+    },
+    "payouts": {
+      "body": "Add your ID and bank details on Stripe so you can be paid for your ticket sales. We never see them."
+    },
+    "repayment": {
+      "success": {
+        "title": "Payment received",
+        "body": "Your balance updates as soon as Stripe confirms the payment, usually within a minute."
+      },
+      "cancelled": {
+        "title": "Payment cancelled",
+        "body": "You weren't charged. You can repay your balance at any time."
+      }
+    }
+  }
+}

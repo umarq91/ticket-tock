@@ -1,0 +1,10 @@
+{
+  "UiAdmin": {
+    "queue": {
+      "nothingWaiting": "Nothing waiting",
+      "review": "Review",
+      "newTab": "(opens in a new tab)",
+      "finished": "Finished requests"
+    }
+  }
+}
